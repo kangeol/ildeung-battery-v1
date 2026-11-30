@@ -1,3 +1,4 @@
+import {approvedNovemberCatalog} from './lib/owner-non-agm-20261130.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
@@ -11,8 +12,8 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const old=p=>execFileSync('git',['show',`${bmw2Baseline}:${p}`],{maxBuffer:10e6});
 const makers=read('data/manufacturers.json'),prices=read('data/battery-prices.json');
 for(const m of makers){const before=JSON.parse(old('data/'+m.file));assert.deepEqual(read('data/'+m.file),m.id==='bmw'?approvedBmw2Rows(before):before);}
-assert.deepEqual(prices,JSON.parse(old('data/battery-prices.json')));
-assert.equal(prices.prices.DIN74R,140000);assert.equal(prices.prices.DF100L,120000);
+assert.deepEqual(prices,approvedNovemberCatalog(JSON.parse(old('data/battery-prices.json'))));
+assert.equal(prices.prices.DIN74R,140000);assert.equal(prices.prices.DF100L,130000);
 const records=makers.flatMap(m=>read('data/'+m.file).map(r=>({...r,manufacturerId:m.id,manufacturerName:m.name})));
 const areas=read('seo-data/smart-consult-location-index.json').localities,policy=read('data/consult-service-policy.json');
 const turn=(state,text)=>conversationTurn(state,text,records,areas,prices,policy);
@@ -74,4 +75,4 @@ for(const p of bmw2HtmlPaths.filter(p=>p.startsWith('car-battery/'))){
  for(const re of [/<title>.*?<\/title>/,/<h1[^>]*>.*?<\/h1>/,/<link rel="canonical"[^>]*>/,/<meta name="description"[^>]*>/])assert.deepEqual(html.match(re)?.[0],prior.match(re)?.[0]);
 }
 assert.doesNotMatch(fs.readFileSync('battery/agm/capacity/agm80.html','utf8'),/2series/);
-console.log({status:'PASS',rows:8,rowYearCases,phrases:phrases.length,negativeProbes:negative,excel:'exact eight cells + official converter',prices:'unchanged',x2:'preserved',explicitProductPrice:'preserved'});
+console.log({status:'PASS',rows:8,rowYearCases,phrases:phrases.length,negativeProbes:negative,excel:'exact eight cells + official converter',prices:'approved November delta only',x2:'preserved',explicitProductPrice:'preserved'});

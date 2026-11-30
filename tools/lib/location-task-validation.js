@@ -8,9 +8,9 @@ import {bmw2HtmlPaths} from './bmw2-approved-data.js';
 
 // Owner-approved start, deliberately NOT HEAD: committed task changes must
 // remain checked, and old accepted workflow changes are not new permission.
-// Audited fast-forward: existing Sportage blog-title classification only;
-// consultation runtime, fitment and prices unchanged. Historical DB oracle stays fixed.
-export const taskBaseline='915827f10d21051540693437d970359030e8ee07';
+// Audited through 2026-11-30 normal blog syncs; runtime and fitment unchanged.
+// Historical DB oracles stay fixed independently of this task's price permission.
+export const taskBaseline='6d99a16e0642541aa35b399ef6e8f2c489bf1e4a';
 export const taskPaths=new Set([
  'data/battery-prices.json','tools/test-din74r-price.js','tools/test-battery-pricing.js',
  'tools/lib/din74r-approved-price-delta.js','tools/lib/assert-non-agm-owner-policy.js',
@@ -45,6 +45,15 @@ for(const p of ['master-db/bmw.xlsx','data/bmw.json','js/smart-consult-conversat
  'tools/lib/location-task-validation.js','tools/test-location-validation.js','tools/test-location-nlu.js',
  'tools/test-brand-service.js','tools/test-product-as-hours.js','tools/test-battery-pricing.js',
  ...bmw2HtmlPaths])taskPaths.add(p);
+// 2026-11-30: catalog-only production change; fitment/runtime/HTML are frozen.
+taskPaths.clear();
+for(const p of ['data/battery-prices.json','tools/lib/owner-non-agm-20261130.js',
+ 'tools/test-owner-non-agm-prices.js','tools/lib/mohave-approved-data.js',
+ 'tools/test-bmw2-inquiry.js','tools/test-brand-service.js','tools/test-product-as-hours.js',
+ 'tools/lib/assert-non-agm-owner-policy.js','tools/test-non-agm-owner-policy.js',
+ 'tools/test-battery-certainty-scope.js','tools/test-battery-pricing.js','tools/test-din74r-price.js',
+ 'tools/test-mohave.js','tools/test-stale-detail-confirmation.js','tools/lib/location-task-validation.js',
+ 'tools/test-location-validation.js'])taskPaths.add(p);
 const git=(args,cwd=process.cwd())=>execFileSync('git',['-c','core.safecrlf=false',...args],{cwd,encoding:'utf8',maxBuffer:50e6});
 const lines=text=>text.trim().split(/\r?\n/).filter(Boolean);
 export function currentTaskChanges(cwd=process.cwd(),baseline=taskBaseline){
@@ -59,8 +68,8 @@ export function assertCurrentTaskScope(paths=currentTaskChanges()){
  return paths;
 }
 export function assertNoCurrentHtml(paths=currentTaskChanges()){
- const approved=new Set(bmw2HtmlPaths);
- assert.deepEqual(paths.filter(p=>p.endsWith('.html')&&!approved.has(p)),[],'current task must not change HTML outside exact Mohave generation');
+ const approved=new Set();
+ assert.deepEqual(paths.filter(p=>p.endsWith('.html')&&!approved.has(p)),[],'current price task must not change HTML');
 }
 export const productApproval='de199b25c62cf2d6ef0faa1e0e2bb6f9af65f8c8';
 const historical=p=>git(['show',p]).replace(/\r\n/g,'\n');

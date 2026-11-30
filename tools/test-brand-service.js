@@ -1,3 +1,4 @@
+import {approvedNovemberPrices} from './lib/owner-non-agm-20261130.js';
 import './lib/blog-sync-approved-freeze.js';
 import {approvedBmw2Rows} from './lib/bmw2-approved-data.js';
 import {approvedMohaveRows} from './lib/mohave-approved-data.js';
@@ -20,7 +21,7 @@ const areas=read('seo-data/smart-consult-location-index.json').localities;
 const baseline='4b7ce6fbb2f0747e05a56bac96a54fc637a56322';
 const git=a=>execFileSync('git',['-c','core.safecrlf=false',...a],{encoding:'utf8',maxBuffer:20e6});
 const before=JSON.parse(git(['show',`${baseline}:data/battery-prices.json`]));
-assert.deepEqual(catalog.prices,approvedDin74rPrices(before.prices));assert.deepEqual(catalog.aliases,before.aliases);assert.deepEqual(catalog.unpriced,[]);assert.equal(Object.keys(catalog.prices).length,26);
+assert.deepEqual(catalog.prices,approvedNovemberPrices(approvedDin74rPrices(before.prices)));assert.deepEqual(catalog.aliases,before.aliases);assert.deepEqual(catalog.unpriced,[]);assert.equal(Object.keys(catalog.prices).length,26);
 const varta={AGM70:220000,AGM80:240000,AGM95:270000,AGM105:330000};
 assert.deepEqual(catalog.brands.VARTA.prices,varta);assert.equal(catalog.defaultAgmBrand,'DELKOR');
 assert.equal(catalog.brands.DELKOR.prices,undefined,'DELKOR references existing base truth');

@@ -1,3 +1,4 @@
+import {approvedNovemberCatalog,approvedNovemberPrices} from './lib/owner-non-agm-20261130.js';
 import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {conversationTurn,createConversationState} from '../js/smart-consult-conversation.js';
 import {authoritativeBrands} from '../js/smart-consult-brand-query.js';
@@ -6,8 +7,8 @@ import {encodeSession,decodeSession} from '../js/smart-consult-session.js';
 import {approvedDin74rPrices} from './lib/din74r-approved-price-delta.js';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),catalog=read('data/battery-prices.json'),policy=read('data/consult-service-policy.json'),rows=read('data/manufacturers.json').flatMap(m=>read('data/'+m.file).map(r=>({...r,manufacturerId:m.id,manufacturerName:m.name}))),areas=read('seo-data/smart-consult-location-index.json').localities;
 const before=JSON.parse(execFileSync('git',['show','14deabe851b137eb2682a77512f98aa8b2805168:data/battery-prices.json'],{encoding:'utf8'}));
-const expectedPrices=approvedDin74rPrices(before.prices);
-assert.deepEqual(catalog,{...before,prices:expectedPrices,nonAgmBrandPolicy:{brand:'DELKOR',scope:'canonical_non_agm',authority:'Owner: ILDEUNG_AI_CONSULT_OWNER_NON_AGM_DELKOR_BRAND_POLICY_V1'}});
+const expectedPrices=approvedNovemberPrices(approvedDin74rPrices(before.prices));
+assert.deepEqual(catalog,approvedNovemberCatalog({...before,prices:approvedDin74rPrices(before.prices),nonAgmBrandPolicy:{brand:'DELKOR',scope:'canonical_non_agm',authority:'Owner: ILDEUNG_AI_CONSULT_OWNER_NON_AGM_DELKOR_BRAND_POLICY_V1'}}));
 const names=['NON_AGM_BRAND_CONFIRMATION_FALLBACK_REMAINING','NON_AGM_BRAND_WRONG','AGM_BRAND_SUPPORT_CHANGED','VARTA_UNSUPPORTED_BRAND_FALSE_SUPPORTED','VARTA_UNSUPPORTED_PRICE_FABRICATED','UNSUPPORTED_BRAND_FABRICATED','BRAND_QUERY_SPEC_LOST','BRAND_QUERY_ALIAS_LOST','BRAND_PRICE_MULTI_INTENT_LOST','BRAND_SESSION_CONTEXT_LOST','AMBIGUOUS_ALIAS_BRAND_AUTOCONFIRM','CANONICAL_PRICE_WRONG'];
 const gates=Object.fromEntries(names.map(n=>[n,0])),checks=Object.fromEntries(names.map(n=>[n,0])),evidence=[];
 const check=(n,ok)=>{checks[n]++;if(!ok)gates[n]++;};

@@ -19,7 +19,7 @@ for(const initial of [createConversationState(),stale(),decodeSession(encodeSess
   assert.equal(state.confirmedBattery,null);assert.doesNotMatch(o.messages.join(' '),/2013|2015|DF80L|교체 가격/);checks++;
   assert.equal(state.previousQuestion.field,'fuel');
  }
- for(const [fuel,spec,amount,copy] of [['가솔린','AGM70',170000,'17만원'],['LPG','DIN60HL',105000,'10만5천원']]){
+ for(const [fuel,spec,amount,copy] of [['가솔린','AGM70',170000,'17만원'],['LPG','DIN60HL',110000,'11만원']]){
   const o=turn(fuel,state);assert.equal(o.state.result.defaultBattery,spec);assert.equal(prices.prices[spec],amount);assert.ok(o.messages.join(' ').includes(copy));checks++;
  }
 }

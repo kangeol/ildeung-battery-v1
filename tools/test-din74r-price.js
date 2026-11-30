@@ -1,3 +1,4 @@
+import {approvedNovemberCatalog} from './lib/owner-non-agm-20261130.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
@@ -9,8 +10,8 @@ import {assertApprovedTraverseData,assertCurrentTaskScope,traverseApproval} from
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const raw=fs.readFileSync('data/battery-prices.json','utf8').replace(/\r\n/g,'\n');
 const oldRaw=execFileSync('git',['show','b0331533daed15ac897f0e38d730859ec7a2de38:data/battery-prices.json'],{encoding:'utf8'}).replace(/\r\n/g,'\n');
-assert.equal(raw,oldRaw.replace('"DIN74R": 130000','"DIN74R": 140000'),'only one price token changes');
-const before=JSON.parse(oldRaw),catalog=JSON.parse(raw),expected={...before,prices:approvedDin74rPrices(before.prices)};
+// Preserve the historical DIN74R approval, then apply only the November price delta.
+const before=JSON.parse(oldRaw),catalog=JSON.parse(raw),expected=approvedNovemberCatalog({...before,prices:approvedDin74rPrices(before.prices)});
 assert.deepEqual(catalog,expected);
 const oldChevrolet=JSON.parse(execFileSync('git',['show',`${traverseApproval}^:data/chevrolet.json`],{encoding:'utf8'}));
 const chevrolet=read('data/chevrolet.json');assertApprovedTraverseData(chevrolet,oldChevrolet);
@@ -45,4 +46,4 @@ assert.match(turn(quoted.state,'DIN74L 가격').messages.join(' '),/DIN74L.*12�
 const missing=structuredClone(catalog);delete missing.prices.DIN74R;missing.unpriced.push('DIN74R');
 assert.equal(batteryPrice('DIN74R',missing).amount,null);assert.doesNotMatch(priceDescription('DIN74R',missing),/14만원|13만원/);
 assert.doesNotMatch(turn(vehicle,'AGM999 가격').messages.join(' '),/\d+(?:만|천)?원/);
-console.log({status:'PASS',price:140000,otherPricesUnchanged:Object.keys(catalog.prices).length-1,explicitTurns:turns,negativePriceProbes:negative,negativeControls:controls,traverse:'AGM80',session:'PASS',fitmentUnchanged:'PASS'});
+console.log({status:'PASS',price:140000,approvedNovemberDelta:true,explicitTurns:turns,negativePriceProbes:negative,negativeControls:controls,traverse:'AGM80',session:'PASS',fitmentUnchanged:'PASS'});

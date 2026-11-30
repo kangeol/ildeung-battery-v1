@@ -13,13 +13,13 @@ const turn=(q,s=createConversationState())=>conversationTurn(s,q,rows,areas,pric
 let cases=0;
 for(const q of ['모하비','기아 모하비','모하비 더마스터','모하비 더 마스터','기아 모하비더마스터','기아 모하비 더 마스터','모하비 배터리','모하비 더 마스터 배터리 가격','모하비더마스터 가격','기아 모하비 배터리 얼마예요']){
  const o=turn(q);assert.equal(o.state.selectedVehicleKey,'kia|모하비',q);assert.equal(o.state.confirmedBattery,'DF100L',q);
- assert.match(o.messages.join(' '),/12만원/);assert.doesNotMatch(o.messages.join(' '),/AGM95|르노/);cases++;
+ assert.match(o.messages.join(' '),/13만원/);assert.doesNotMatch(o.messages.join(' '),/AGM95|르노/);cases++;
 }
 let s=createConversationState();
 for(const q of ['모하비 더마스터','모하비 더마스터','델코100L','100L 가격']){
- const o=turn(q,s);s=o.state;assert.equal(s.selectedVehicleKey,'kia|모하비');assert.match(o.messages.join(' '),/DF100L.*12만원/);cases++;
+ const o=turn(q,s);s=o.state;assert.equal(s.selectedVehicleKey,'kia|모하비');assert.match(o.messages.join(' '),/DF100L.*13만원/);cases++;
 }
-for(const [q,spec,price] of [['DIN100L 가격','DIN100L','15만원'],['DIN74R 가격','DIN74R','14만원']]){
+for(const [q,spec,price] of [['DIN100L 가격','DIN100L','15만5천원'],['DIN74R 가격','DIN74R','14만원']]){
  const o=turn(q,s);assert.match(o.messages.join(' '),new RegExp(spec+'.*'+price));assert.equal(o.state.selectedVehicleKey,'kia|모하비');cases++;
 }
 for(const q of ['르노 마스터','마스터']){
@@ -38,7 +38,7 @@ for(const battery of ['AGM95','AGM80']){
  const original=read('data/kia.json'),expected=approvedMohaveRows(original.slice(0,-1)),bad=structuredClone(expected);
  bad.at(-1).defaultBattery=battery;assert.throws(()=>assert.deepEqual(bad,expected));cases++;
 }
-assert.equal(prices.prices.DF100L,120000);assert.equal(prices.prices.DIN100L,150000);assert.equal(prices.prices.AGM95,220000);
+assert.equal(prices.prices.DF100L,130000);assert.equal(prices.prices.DIN100L,155000);assert.equal(prices.prices.AGM95,220000);
 let rejected=0;
 // Exercise the actual historical oracle with isolated in-memory corruptions.
 for(const [file,mutate] of [
@@ -61,4 +61,4 @@ assert.throws(()=>assertMohaveSitemap(sitemap.replace('/kia/mohave.html','/renau
 assert.throws(()=>assertMohaveSitemap(sitemap.replace('/kia/k5.html','/kia/not-approved.html')),assert.AssertionError);rejected++;
 const incorrectRows=structuredClone(rows);incorrectRows.find(r=>r.vehicle==='모하비').defaultBattery='AGM95';
 assert.throws(()=>assert.equal(conversationTurn(createConversationState(),'모하비 더마스터',incorrectRows,areas,prices,policy).state.confirmedBattery,'DF100L'));rejected++;
-console.log({status:'PASS',cases,negativeProbes:rejected,rows:rows.length,family:'kia|모하비',battery:'DF100L',price:120000});
+console.log({status:'PASS',cases,negativeProbes:rejected,rows:rows.length,family:'kia|모하비',battery:'DF100L',price:130000});

@@ -1,3 +1,4 @@
+import {approvedNovemberCatalog} from './owner-non-agm-20261130.js';
 import assert from 'node:assert/strict';
 import {approvedBmw2Rows,bmw2HtmlPaths} from './bmw2-approved-data.js';
 import fs from 'node:fs';
@@ -87,7 +88,7 @@ export function assertMohaveDataset(read=p=>JSON.parse(fs.readFileSync(p,'utf8')
   count+=current.length;
  }
  assert.equal(count,approvedVehicleCount);
- assert.deepEqual(read('data/battery-prices.json'),old('data/battery-prices.json'),'all prices unchanged');
+ assert.deepEqual(read('data/battery-prices.json'),approvedNovemberCatalog(old('data/battery-prices.json')),'only approved November prices changed');
  assertMohaveWorkbook();
  assertMohaveThumbnail();
  return count;
