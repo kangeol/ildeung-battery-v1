@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-11-29T10:52:23.506Z",
+  "syncedAt": "2026-11-30T12:07:22.125Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 2,
-    "preservedPreviousPosts": 496,
+    "preservedPreviousPosts": 498,
     "duplicateRemoved": 48,
-    "thumbnailSuccess": 498,
+    "thumbnailSuccess": 500,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 450,
-    "vehicleMatches": 423,
-    "detailMatches": 104,
-    "regionMatches": 381,
+    "manufacturerMatches": 452,
+    "vehicleMatches": 425,
+    "detailMatches": 105,
+    "regionMatches": 383,
     "neighborhoodMatches": 317,
-    "batteryMatches": 380,
+    "batteryMatches": 382,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,304 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 381,
-    "actualRegionMatches": 381,
+    "actualAreaMatches": 383,
+    "actualRegionMatches": 383,
     "actualNeighborhoodMatches": 317,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224497788942",
+      "title": "관악구 청림동 2022년식 BMW X3 G01 바르타 AGM95 출장배터리교체 가격 및 비용 안내｜여름에는 괜찮았던 배터리, 겨울에도 괜찮을까요?",
+      "url": "https://blog.naver.com/kang10107/224497788942",
+      "publishedAt": "2026-11-30",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224497788942.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjExMzBfMjU2/MDAxNzk1OTk3NzU5OTEw.nqKUw_QGIYUno6RKAnpCOQnBv9s8igQ66QTcx_PF2Egg.bal5w5shXW7YDn_SoBXHCd6Os4QO8f4flLXjG1TR268g.JPEG/bmw-bmw-x3-g01-agm95-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 이번에 소개해 드릴 차량은 서울 관악구 청림동에서 출장배터리교체를 진행한 2022년식 BMW X3 G01입니다. 장착 제품은 바르타 AGM95이며, 배터리 등록 작업을 포함한 교체 비용은 27만원입니다. 여름 동안 시동에 별다른 문제가 없었다면 겨울에도 배터리를 그대로 사용해도 괜찮을지 궁금하실 텐데요. 자동차배터리는 기온에 따라 전기를 공급하는 능력이 달라질 수 있습니다. 따뜻한 날에는 크게 느껴지지 않았던 성능 저하가 추운 날 드러나기도 합니다. 그렇다면 겨울철 배터리 교체는 어떤.......",
+      "tags": [
+        "관악구배터리",
+        "관악구출장배터리",
+        "관악자동차배터리",
+        "청림동출장배터리",
+        "bmw배터리",
+        "bmw배터리가격",
+        "bmwx3배터리",
+        "x3배터리가격",
+        "x3배터리교체비용",
+        "바르타배터리",
+        "바르타agm95",
+        "바르타agm95출장",
+        "바르타agm95배터리",
+        "출장배터리교체",
+        "자동차배터리가격",
+        "배터리교체비용",
+        "자동차배터리비용",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "BMW",
+        "manufacturers": [
+          {
+            "id": "bmw",
+            "name": "BMW"
+          }
+        ],
+        "vehicle": "BMW X3",
+        "vehicles": [
+          {
+            "manufacturerId": "bmw",
+            "manufacturerName": "BMW",
+            "vehicleName": "X3",
+            "displayName": "BMW X3",
+            "urlPath": "/car-battery/bmw/x3.html",
+            "matchedAlias": "BMW X3",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "bmw",
+            "manufacturerName": "BMW",
+            "vehicleName": "X3",
+            "displayVehicleName": "BMW X3",
+            "label": "G01",
+            "slug": "g01",
+            "urlPath": "/car-battery/bmw/x3/g01.html",
+            "vehicleUrlPath": "/car-battery/bmw/x3.html",
+            "matchedAlias": "G01"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "bmw",
+            "manufacturerName": "BMW",
+            "vehicleName": "X3",
+            "displayName": "BMW X3",
+            "urlPath": "/car-battery/bmw/x3.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "gwanak-gu",
+          "regionName": "관악구",
+          "label": "서울 관악구",
+          "urlPath": "/area/seoul/gwanak-gu.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gwanak-gu",
+            "regionName": "관악구",
+            "label": "서울 관악구",
+            "urlPath": "/area/seoul/gwanak-gu.html",
+            "matchedAlias": "관악구"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM95"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/bmw/x3.html"
+          ],
+          "details": [
+            "/car-battery/bmw/x3/g01.html"
+          ],
+          "manufacturers": [
+            "/car-battery/bmw.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/gwanak-gu.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm95.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "서울 관악구에서 BMW X3 G01 AGM95 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224496645015",
+      "title": "인천 검단구 검단동 2019년식 기아 쏘울EV 델코 AGM60 출장배터리교체 가격 및 비용 안내｜계절별 12V 배터리 점검과 교체 기준",
+      "url": "https://blog.naver.com/kang10107/224496645015",
+      "publishedAt": "2026-11-30",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224496645015.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjExMjlfMTUg/MDAxNzk1OTEyNDE4Mjky.vacvM7FCjHwNPCpiEFsdJLsszIyWjn5gptU7i4mXzzkg.gnDSNtmj36c-JdZpa9CddGCxelc-QeNqk4brgcYOLL4g.JPEG/image-ev-agm60-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘은 인천 검단구 검단동에서 진행한 2019년식 기아 쏘울EV 배터리 출장 교체 작업을 소개해 드리겠습니다. 이번 차량에 장착한 제품은 델코 AGM60이며, 출장 교체 비용은 15만 5천원입니다. 전기차도 일반 자동차처럼 시동과 전기장치 작동에 필요한 12V 보조배터리를 사용한다는 사실, 알고 계셨나요? 쏘울EV는 전기모터로 움직이는 차량이지만 차량의 전자제어장치와 각종 저전압 장치에는 별도의 12V 전원이 필요합니다. 특히 계절이 바뀔 때마다 배터리를 교체해야 하는지 궁금해하시는 분.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "검단구배터리",
+        "검단구출장배터리",
+        "검단동배터리",
+        "쏘울ev배터리",
+        "쏘울ev배터리가격",
+        "델코agm60",
+        "델코agm60가격",
+        "델코agm60교체비용",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리",
+        "차량배터리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "쏘울",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "쏘울",
+            "displayName": "쏘울",
+            "urlPath": "/car-battery/kia/soul.html",
+            "matchedAlias": "쏘울",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "쏘울",
+            "displayName": "쏘울",
+            "urlPath": "/car-battery/kia/soul.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "geomdan-gu",
+          "regionName": "검단구",
+          "label": "인천 검단구",
+          "urlPath": "/area/incheon/geomdan-gu.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "geomdan-gu",
+            "regionName": "검단구",
+            "label": "인천 검단구",
+            "urlPath": "/area/incheon/geomdan-gu.html",
+            "matchedAlias": "검단구"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM60"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/soul.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/geomdan-gu.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm60.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "인천 검단구에서 쏘울 AGM60 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
     {
       "id": "224496642286",
       "title": "시흥 배곧동 2024년식 현대 스타리아 델코 AGM80R 출장배터리교체 가격 및 비용 안내｜장기주차 후 배터리 충전과 교체 판단",
