@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-11-30T12:07:22.125Z",
+  "syncedAt": "2026-12-01T19:47:37.103Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 2,
-    "preservedPreviousPosts": 498,
-    "duplicateRemoved": 48,
-    "thumbnailSuccess": 500,
+    "newPosts": 3,
+    "preservedPreviousPosts": 500,
+    "duplicateRemoved": 47,
+    "thumbnailSuccess": 503,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 452,
-    "vehicleMatches": 425,
-    "detailMatches": 105,
-    "regionMatches": 383,
-    "neighborhoodMatches": 317,
-    "batteryMatches": 382,
+    "manufacturerMatches": 455,
+    "vehicleMatches": 428,
+    "detailMatches": 106,
+    "regionMatches": 386,
+    "neighborhoodMatches": 319,
+    "batteryMatches": 385,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,474 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 383,
-    "actualRegionMatches": 383,
-    "actualNeighborhoodMatches": 317,
+    "actualAreaMatches": 386,
+    "actualRegionMatches": 386,
+    "actualNeighborhoodMatches": 319,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224499305620",
+      "title": "서초 서초동 2023년식 기아 K5 DL3 델코 AGM70 출장배터리교체 가격 및 비용 안내｜출근길 배터리 방전과 재방전 예방 교체",
+      "url": "https://blog.naver.com/kang10107/224499305620",
+      "publishedAt": "2026-12-01",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224499305620.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDFfNzkg/MDAxNzk2MDgzOTk3NjE1.3egXmNdg9-0xk9reRPHG4Ho5pnsdHsPDigSTRq_4m8Yg.Sv1mFyIe0esSST8mraW77ml_zgGrB79-N6_Uet3dkMgg.JPEG/image-k5-dl3-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 서울 서초구 서초동에서 배터리 출장 교체를 진행한 2023년식 기아 K5 DL3입니다. 교체 제품은 델코 AGM70이며, 출장 장착 비용은 17만원입니다. 바쁜 아침에 출근하려고 주차장에 내려갔는데 자동차 시동이 걸리지 않는다면 정말 난감하겠지요. 한 번이라도 이런 경험을 했다면 다음 날 아침에도 같은 문제가 생기지 않을까 신경 쓰일 수 있습니다. 오늘은 K5 DL3 배터리 교체 과정과 함께 갑작스러운 방전을 경험한 뒤 어떤 부분을 확인하면 좋을지 알아보겠습니다. --.......",
+      "tags": [
+        "서초배터리",
+        "서초출장배터리",
+        "서초자동차배터리",
+        "서초동배터리",
+        "k5배터리",
+        "k5배터리가격",
+        "k5dl3배터리",
+        "k5dl3배터리교체",
+        "k5배터리교체비용",
+        "델코agm70",
+        "agm70",
+        "일등밧데리",
+        "자동차배터리가격",
+        "출장배터리교체",
+        "자동차배터리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K5",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "matchedAlias": "K5",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayVehicleName": "K5",
+            "label": "DL3",
+            "slug": "dl3",
+            "urlPath": "/car-battery/kia/k5/dl3.html",
+            "vehicleUrlPath": "/car-battery/kia/k5.html",
+            "matchedAlias": "DL3"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "seocho-gu",
+          "regionName": "서초구",
+          "neighborhoodName": "서초동",
+          "label": "서울 서초구 서초동",
+          "urlPath": "/area/seoul/seocho-gu/seocho-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "seocho-gu",
+            "regionName": "서초구",
+            "label": "서울 서초구",
+            "urlPath": "/area/seoul/seocho-gu.html",
+            "matchedAlias": "서초"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "seocho-gu",
+            "regionName": "서초구",
+            "name": "서초동",
+            "legalName": "서울특별시 서초구 서초동",
+            "label": "서울 서초구 서초동",
+            "urlPath": "/area/seoul/seocho-gu/seocho-dong.html",
+            "matchedAlias": "서초동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k5.html"
+          ],
+          "details": [
+            "/car-battery/kia/k5/dl3.html"
+          ],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/seocho-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/seocho-gu/seocho-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "서초구 서초동에서 K5 DL3 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224499300607",
+      "title": "인천 연수구 선학동 2023년식 기아 셀토스 델코 AGM60 출장배터리교체 가격 및 비용 안내｜출퇴근 차량 배터리 교체",
+      "url": "https://blog.naver.com/kang10107/224499300607",
+      "publishedAt": "2026-12-01",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224499300607.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDFfNjkg/MDAxNzk2MDgzNzE5NjQw.Hw6e9imZxCw8yKtkhKzWSXVj4EYko1PyumbRwg6S4WYg.l1kzT4W7kspjqFUqMEVVnJLP2ZNphWtHb9iSq60Dn5Ug.JPEG/image-image-agm60-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 인천 연수구 선학동에서 배터리 교체를 진행한 2023년식 기아 셀토스입니다. 장착 제품은 델코 AGM60이며, 출장 교체 비용은 15만 5천원입니다. 매일 출퇴근에 사용하는 자동차라면 갑작스러운 배터리 방전이 더욱 부담스러울 수 있습니다. 아침에 출근하려는데 시동이 걸리지 않으면 배터리 문제뿐 아니라 하루 일정에도 영향을 받기 때문인데요. 그렇다고 오래 사용한 배터리를 무조건 미리 교체해야 하는 것은 아닙니다. 현재 배터리의 상태를 알고 사용한다면 예방 교.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리교체",
+        "인천자동차배터리",
+        "선학동배터리",
+        "연수구출장배터리",
+        "선학동자동차배터리",
+        "셀토스배터리",
+        "셀토스배터리가격",
+        "셀토스배터리교체비용",
+        "셀토스배터리비용",
+        "델코agm60",
+        "델코agm60가격",
+        "델코agm60교체비용",
+        "agm60",
+        "출장배터리교체",
+        "일등밧데리",
+        "자동차배터리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "셀토스",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "셀토스",
+            "displayName": "셀토스",
+            "urlPath": "/car-battery/kia/seltos.html",
+            "matchedAlias": "셀토스",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "셀토스",
+            "displayName": "셀토스",
+            "urlPath": "/car-battery/kia/seltos.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "yeonsu-gu",
+          "regionName": "연수구",
+          "neighborhoodName": "선학동",
+          "label": "인천 연수구 선학동",
+          "urlPath": "/area/incheon/yeonsu-gu/seonhak-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "yeonsu-gu",
+            "regionName": "연수구",
+            "label": "인천 연수구",
+            "urlPath": "/area/incheon/yeonsu-gu.html",
+            "matchedAlias": "연수구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "yeonsu-gu",
+            "regionName": "연수구",
+            "name": "선학동",
+            "legalName": "인천광역시 연수구 선학동",
+            "label": "인천 연수구 선학동",
+            "urlPath": "/area/incheon/yeonsu-gu/seonhak-dong.html",
+            "matchedAlias": "선학동"
+          }
+        ],
+        "batteryModels": [
+          "AGM60"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/seltos.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/yeonsu-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/yeonsu-gu/seonhak-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm60.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "연수구 선학동에서 셀토스 AGM60 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224499295160",
+      "title": "김포 고촌읍 2022년식 쉐보레 트레일블레이저 델코 AGM70 출장배터리교체 가격 및 비용 안내｜가족여행 전 자동차배터리 점검",
+      "url": "https://blog.naver.com/kang10107/224499295160",
+      "publishedAt": "2026-12-01",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224499295160.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDFfMjIw/MDAxNzk2MDgzNDI1Mjk0.vvnnxvAXkrm8o24izun0qfC4vB5CyfrK4HkWpmNb2Nkg.PkcBzns8AX4pHj1zvX0Q1ISMnmKe9n0bbv-SfB3Sncog.JPEG/image-image-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 출장배터리교체 차량은 2022년식 쉐보레 트레일블레이저입니다. 경기 김포시 고촌읍에서 델코 AGM70 신품으로 교체했으며, 출장 장착 비용은 17만원입니다. 가족과 함께 장거리 여행을 준비하다 보면 평소에는 크게 신경 쓰지 않았던 자동차배터리도 걱정될 수 있습니다. 출발하는 날 아침에 갑자기 시동이 걸리지 않거나 목적지에서 방전된다면 곤란하겠지요. 그렇다고 여행을 앞두고 멀쩡한 배터리까지 교체할 필요는 없습니다. 출발 전에 여유를 두고 현재 상태를 확인하면 충.......",
+      "tags": [
+        "김포배터리",
+        "김포출장배터리",
+        "김포자동차배터리",
+        "고촌읍출장배터리",
+        "쉐보레배터리",
+        "트레일블레이저배터리",
+        "트레일블레이저배터리가격",
+        "트레일블레이저밧데리가격",
+        "트레일블레이저배터리교체비용",
+        "델코agm70",
+        "델코agm70가격",
+        "agm70교체비용",
+        "agm70가격",
+        "출장배터리교체",
+        "자동차배터리",
+        "자동차배터리가격"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "쉐보레",
+        "manufacturers": [
+          {
+            "id": "chevrolet",
+            "name": "쉐보레"
+          }
+        ],
+        "vehicle": "트레일블레이저",
+        "vehicles": [
+          {
+            "manufacturerId": "chevrolet",
+            "manufacturerName": "쉐보레",
+            "vehicleName": "트레일블레이저",
+            "displayName": "트레일블레이저",
+            "urlPath": "/car-battery/chevrolet/trailblazer.html",
+            "matchedAlias": "트레일블레이저",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "chevrolet",
+            "manufacturerName": "쉐보레",
+            "vehicleName": "트레일블레이저",
+            "displayName": "트레일블레이저",
+            "urlPath": "/car-battery/chevrolet/trailblazer.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "gimpo-si",
+          "regionName": "김포시",
+          "label": "경기 김포시",
+          "urlPath": "/area/gyeonggi/gimpo-si.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gimpo-si",
+            "regionName": "김포시",
+            "label": "경기 김포시",
+            "urlPath": "/area/gyeonggi/gimpo-si.html",
+            "matchedAlias": "김포"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/chevrolet/trailblazer.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/chevrolet.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/gimpo-si.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "경기 김포시에서 트레일블레이저 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
     {
       "id": "224497788942",
       "title": "관악구 청림동 2022년식 BMW X3 G01 바르타 AGM95 출장배터리교체 가격 및 비용 안내｜여름에는 괜찮았던 배터리, 겨울에도 괜찮을까요?",
