@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-01T19:47:37.103Z",
+  "syncedAt": "2026-12-02T07:11:35.726Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 3,
-    "preservedPreviousPosts": 500,
-    "duplicateRemoved": 47,
-    "thumbnailSuccess": 503,
+    "newPosts": 1,
+    "preservedPreviousPosts": 503,
+    "duplicateRemoved": 49,
+    "thumbnailSuccess": 504,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 455,
-    "vehicleMatches": 428,
+    "manufacturerMatches": 456,
+    "vehicleMatches": 429,
     "detailMatches": 106,
-    "regionMatches": 386,
-    "neighborhoodMatches": 319,
-    "batteryMatches": 385,
+    "regionMatches": 387,
+    "neighborhoodMatches": 320,
+    "batteryMatches": 386,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,166 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 386,
-    "actualRegionMatches": 386,
-    "actualNeighborhoodMatches": 319,
+    "actualAreaMatches": 387,
+    "actualRegionMatches": 387,
+    "actualNeighborhoodMatches": 320,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224500835979",
+      "title": "하남 천현동 2021년식 기아 K8 2.5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜일등밧데리",
+      "url": "https://blog.naver.com/kang10107/224500835979",
+      "publishedAt": "2026-12-02",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224500835979.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMjU4/MDAxNzk2MTcyMzA1OTkz.IsQk2HWdLkuIXca2_aAP3yZw8PjDxbvC29NABlt61D4g.N_aE_W410lNcco-Cz_06oQR4UC_mfBZdtvh-MPRRF8sg.PNG/%C0%DA%B5%BF%C2%F7%B9%E8%C5%CD%B8%AE%B1%B3%C3%BC.png?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 경기 하남시 천현동에서 출장배터리교체를 진행한 2021년식 기아 K8 2.5입니다. 이번 차량에는 델코 AGM70을 장착했으며, 출장 교체 비용은 17만원입니다. 자동차 시동은 잘 걸리지만 배터리를 사용한 기간이 길어지면 언제 방전될지 걱정되실 수 있습니다. 특히 추운 날씨에는 아침마다 시동을 걸면서 배터리 상태가 신경 쓰이기도 하는데요. 아직 불편함이 없는 상황이라면 어떤 기준으로 교체를 결정하는 것이 좋을까요? 오늘 K8 배터리 교체 내용과 함께 알아보겠습.......",
+      "tags": [
+        "하남배터리",
+        "하남출장배터리",
+        "하남자동차배터리",
+        "천현동배터리",
+        "k8배터리",
+        "k8배터리교체",
+        "k8배터리가격",
+        "k8배터리교체비용",
+        "델코agm70",
+        "델코agm70가격",
+        "agm70가격",
+        "agm70배터리",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K8",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "matchedAlias": "K8",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "hanam-si",
+          "regionName": "하남시",
+          "neighborhoodName": "천현동",
+          "label": "경기 하남시 천현동",
+          "urlPath": "/area/gyeonggi/hanam-si/cheonhyeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "hanam-si",
+            "regionName": "하남시",
+            "label": "경기 하남시",
+            "urlPath": "/area/gyeonggi/hanam-si.html",
+            "matchedAlias": "하남"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "hanam-si",
+            "regionName": "하남시",
+            "name": "천현동",
+            "legalName": "경기도 하남시 천현동",
+            "label": "경기 하남시 천현동",
+            "urlPath": "/area/gyeonggi/hanam-si/cheonhyeon-dong.html",
+            "matchedAlias": "천현동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k8.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/hanam-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/hanam-si/cheonhyeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "하남시 천현동에서 K8 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224499305620",
       "title": "서초 서초동 2023년식 기아 K5 DL3 델코 AGM70 출장배터리교체 가격 및 비용 안내｜출근길 배터리 방전과 재방전 예방 교체",
