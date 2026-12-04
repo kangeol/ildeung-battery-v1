@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-02T07:11:35.726Z",
+  "syncedAt": "2026-12-04T03:29:45.250Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 503,
+    "preservedPreviousPosts": 504,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 504,
+    "thumbnailSuccess": 505,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 456,
-    "vehicleMatches": 429,
+    "manufacturerMatches": 457,
+    "vehicleMatches": 430,
     "detailMatches": 106,
-    "regionMatches": 387,
-    "neighborhoodMatches": 320,
-    "batteryMatches": 386,
+    "regionMatches": 388,
+    "neighborhoodMatches": 321,
+    "batteryMatches": 387,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,168 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 387,
-    "actualRegionMatches": 387,
-    "actualNeighborhoodMatches": 320,
+    "actualAreaMatches": 388,
+    "actualRegionMatches": 388,
+    "actualNeighborhoodMatches": 321,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224503633340",
+      "title": "인천 서해구 신현동 2020년식 랜드로버 디스커버리5 델코 AGM95 출장배터리교체 가격 및 비용 안내｜오래 사용한 배터리의 교체 시기",
+      "url": "https://blog.naver.com/kang10107/224503633340",
+      "publishedAt": "2026-12-04",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224503633340.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjI3/MDAxNzk2MzQ2MDQ3Nzg4.Bc-AmjWT1i4_JT9TRNTTEzmDJh7l4kPCTehmGQ9_M8og.OObotAg9SDtndiR-1AsK7gavgqAIOt3QnYKE1uYIQ5Eg.JPEG/image-5-agm95-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 인천 서해구 신현동에서 배터리 교체를 진행한 2020년식 랜드로버 디스커버리5입니다. 이번 작업에는 델코 AGM95를 사용했으며, 배터리 등록 코딩을 포함한 출장 교체 비용은 22만원입니다. 자동차배터리를 오래 사용하다 보면 고장 날 때까지 사용하는 것이 좋을지, 방전되기 전에 미리 교체하는 것이 좋을지 고민하게 됩니다. 아직 시동이 잘 걸린다면 교체 비용이 아깝게 느껴질 수도 있는데요. 배터리 사용기간과 현재 성능, 평소 자동차가 얼마나 필요한지를 함께 고.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리교체",
+        "인천자동차배터리",
+        "신현동배터리",
+        "서해구배터리",
+        "랜드로버배터리",
+        "디스커버리5배터리",
+        "디스버커리5배터리가격",
+        "디스커버리5배터리교체비용",
+        "델코agm95",
+        "델코agm95교체",
+        "델코agm95가격",
+        "agm95",
+        "agm95교체",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "랜드로버",
+        "manufacturers": [
+          {
+            "id": "landrover",
+            "name": "랜드로버"
+          }
+        ],
+        "vehicle": "랜드로버 디스커버리",
+        "vehicles": [
+          {
+            "manufacturerId": "landrover",
+            "manufacturerName": "랜드로버",
+            "vehicleName": "디스커버리",
+            "displayName": "랜드로버 디스커버리",
+            "urlPath": "/car-battery/landrover/discovery.html",
+            "matchedAlias": "랜드로버 디스커버리",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "landrover",
+            "manufacturerName": "랜드로버",
+            "vehicleName": "디스커버리",
+            "displayName": "랜드로버 디스커버리",
+            "urlPath": "/car-battery/landrover/discovery.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "seohae-gu",
+          "regionName": "서해구",
+          "neighborhoodName": "신현동",
+          "label": "인천 서해구 신현동",
+          "urlPath": "/area/incheon/seohae-gu/sinhyeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "seohae-gu",
+            "regionName": "서해구",
+            "label": "인천 서해구",
+            "urlPath": "/area/incheon/seohae-gu.html",
+            "matchedAlias": "서해구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "seohae-gu",
+            "regionName": "서해구",
+            "name": "신현동",
+            "legalName": "인천광역시 서해구 신현동",
+            "label": "인천 서해구 신현동",
+            "urlPath": "/area/incheon/seohae-gu/sinhyeon-dong.html",
+            "matchedAlias": "신현동"
+          }
+        ],
+        "batteryModels": [
+          "AGM95"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/landrover/discovery.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/landrover.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/seohae-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/seohae-gu/sinhyeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm95.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "서해구 신현동에서 랜드로버 디스커버리 AGM95 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224500835979",
       "title": "하남 천현동 2021년식 기아 K8 2.5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜일등밧데리",
