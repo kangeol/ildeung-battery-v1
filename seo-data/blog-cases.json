@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-04T03:29:45.250Z",
+  "syncedAt": "2026-12-05T11:03:51.234Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 1,
-    "preservedPreviousPosts": 504,
-    "duplicateRemoved": 49,
-    "thumbnailSuccess": 505,
+    "newPosts": 2,
+    "preservedPreviousPosts": 505,
+    "duplicateRemoved": 48,
+    "thumbnailSuccess": 507,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 457,
-    "vehicleMatches": 430,
-    "detailMatches": 106,
-    "regionMatches": 388,
-    "neighborhoodMatches": 321,
-    "batteryMatches": 387,
+    "manufacturerMatches": 459,
+    "vehicleMatches": 432,
+    "detailMatches": 107,
+    "regionMatches": 390,
+    "neighborhoodMatches": 323,
+    "batteryMatches": 389,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,336 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 388,
-    "actualRegionMatches": 388,
-    "actualNeighborhoodMatches": 321,
+    "actualAreaMatches": 390,
+    "actualRegionMatches": 390,
+    "actualNeighborhoodMatches": 323,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224504810998",
+      "title": "광명 광명동 2021년식 지프 랭글러 델코 AGM80 출장배터리교체 가격 및 비용 안내｜첫 방전 이후 예방 교체 판단",
+      "url": "https://blog.naver.com/kang10107/224504810998",
+      "publishedAt": "2026-12-05",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224504810998.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDVfMjk1/MDAxNzk2NDMwMzc1MzY1.uHB6IXPPK89iykxyWc3s6jGqlULwxTO_2Xu14fEYeFcg.04IdNiTdKcBgVgBFh6Fve8TE107CRqqrbBuVl2O0Zb4g.PNG/%C0%DA%B5%BF%C2%F7%B9%E8%C5%CD%B8%AE%B1%B3%C3%BC.png?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 경기 광명시 광명동에서 배터리 교체를 진행한 2021년식 지프 랭글러입니다. 이번 차량에 사용한 제품은 델코 AGM80이며, 출장 장착 비용은 19만원입니다. 자동차배터리가 처음 방전됐을 때는 교체 비용이 조금 아깝게 느껴질 수도 있습니다. 충전해서 더 사용할 수 있을 것 같기도 하고, 그렇다고 그대로 사용하자니 또다시 시동이 걸리지 않을까 걱정되기 때문인데요. 이럴 때는 배터리의 실제 성능과 다시 방전됐을 때 겪을 수 있는 불편을 나눠 생각해 보시면 좋습니.......",
+      "tags": [
+        "광명배터리",
+        "광명출장배터리",
+        "광명자동차배터리",
+        "지프배터리",
+        "지프랭글러배터리",
+        "랭글러배터리가격",
+        "랭글러배터리교체비용",
+        "agm80",
+        "델코agm80",
+        "델코agm80가격",
+        "델코agm80교체비용",
+        "agm80교체비용",
+        "agm80가격",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "지프",
+        "manufacturers": [
+          {
+            "id": "jeep",
+            "name": "지프"
+          }
+        ],
+        "vehicle": "지프 랭글러",
+        "vehicles": [
+          {
+            "manufacturerId": "jeep",
+            "manufacturerName": "지프",
+            "vehicleName": "랭글러",
+            "displayName": "지프 랭글러",
+            "urlPath": "/car-battery/jeep/wrangler.html",
+            "matchedAlias": "지프 랭글러",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "jeep",
+            "manufacturerName": "지프",
+            "vehicleName": "랭글러",
+            "displayName": "지프 랭글러",
+            "urlPath": "/car-battery/jeep/wrangler.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "gwangmyeong-si",
+          "regionName": "광명시",
+          "neighborhoodName": "광명동",
+          "label": "경기 광명시 광명동",
+          "urlPath": "/area/gyeonggi/gwangmyeong-si/gwangmyeong-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gwangmyeong-si",
+            "regionName": "광명시",
+            "label": "경기 광명시",
+            "urlPath": "/area/gyeonggi/gwangmyeong-si.html",
+            "matchedAlias": "광명"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gwangmyeong-si",
+            "regionName": "광명시",
+            "name": "광명동",
+            "legalName": "경기도 광명시 광명동",
+            "label": "경기 광명시 광명동",
+            "urlPath": "/area/gyeonggi/gwangmyeong-si/gwangmyeong-dong.html",
+            "matchedAlias": "광명동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/jeep/wrangler.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/jeep.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/gwangmyeong-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/gwangmyeong-si/gwangmyeong-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "광명시 광명동에서 지프 랭글러 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224504807553",
+      "title": "강남 신사동 2020년식 현대 아반떼 CN7 델코 AGM70 출장배터리교체 가격 및 비용 안내｜일등밧데리",
+      "url": "https://blog.naver.com/kang10107/224504807553",
+      "publishedAt": "2026-12-05",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224504807553.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDVfNiAg/MDAxNzk2NDMwMTAzNzE2.fJnAtDlnL9Az6rM4HN-96HuwaHlsdo_j2-bnjPylL3gg.xS6CZrhXJqjmoTz7PlIDQFM_l3_R9yWjZRjc0EQzA6Ag.JPEG/image-cn7-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 서울 강남구 신사동에서 배터리 교체를 진행한 2020년식 현대 아반떼 CN7입니다. 교체 제품은 델코 AGM70이며, 출장 장착 비용은 17만원입니다. 명절이나 장거리 운행을 앞두고 자동차배터리를 미리 바꿔야 할지 고민하시는 분들이 계십니다. 멀리 운전해야 하니 새 배터리로 교체하는 것이 마음은 편하겠지만, 예정된 주행거리가 길다는 이유만으로 교체할 필요는 없습니다. 오히려 출발하기 전 현재 배터리 상태와 이전 방전 경험을 살펴보는 것이 중요합니다. --- ?.......",
+      "tags": [
+        "강남배터리",
+        "강남출장배터리",
+        "강남자동차배터리",
+        "신사동배터리",
+        "신사동출장배터리",
+        "아반떼배터리",
+        "아반떼배터리가격",
+        "아반떼배터리교체",
+        "델코agm70",
+        "델코agm70가격",
+        "델코agm70교체",
+        "agm70교체",
+        "agm70교체비용",
+        "배터리가격",
+        "배터리출장가격",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "아반떼",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "아반떼",
+            "displayName": "아반떼",
+            "urlPath": "/car-battery/hyundai/avante.html",
+            "matchedAlias": "아반떼",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "아반떼",
+            "displayVehicleName": "아반떼",
+            "label": "CN7",
+            "slug": "cn7",
+            "urlPath": "/car-battery/hyundai/avante/cn7.html",
+            "vehicleUrlPath": "/car-battery/hyundai/avante.html",
+            "matchedAlias": "CN7"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "아반떼",
+            "displayName": "아반떼",
+            "urlPath": "/car-battery/hyundai/avante.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "gangnam-gu",
+          "regionName": "강남구",
+          "neighborhoodName": "신사동",
+          "label": "서울 강남구 신사동",
+          "urlPath": "/area/seoul/gangnam-gu/sinsa-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gangnam-gu",
+            "regionName": "강남구",
+            "label": "서울 강남구",
+            "urlPath": "/area/seoul/gangnam-gu.html",
+            "matchedAlias": "강남"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gangnam-gu",
+            "regionName": "강남구",
+            "name": "신사동",
+            "legalName": "서울특별시 강남구 신사동",
+            "label": "서울 강남구 신사동",
+            "urlPath": "/area/seoul/gangnam-gu/sinsa-dong.html",
+            "matchedAlias": "신사동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/avante.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/avante/cn7.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/gangnam-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/gangnam-gu/sinsa-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "강남구 신사동에서 아반떼 CN7 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224503633340",
       "title": "인천 서해구 신현동 2020년식 랜드로버 디스커버리5 델코 AGM95 출장배터리교체 가격 및 비용 안내｜오래 사용한 배터리의 교체 시기",
