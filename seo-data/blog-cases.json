@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-06T10:45:17.535Z",
+  "syncedAt": "2026-12-07T11:58:00.650Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 1,
-    "preservedPreviousPosts": 507,
-    "duplicateRemoved": 49,
-    "thumbnailSuccess": 508,
+    "newPosts": 3,
+    "preservedPreviousPosts": 508,
+    "duplicateRemoved": 47,
+    "thumbnailSuccess": 511,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 460,
-    "vehicleMatches": 433,
+    "manufacturerMatches": 462,
+    "vehicleMatches": 435,
     "detailMatches": 107,
-    "regionMatches": 391,
-    "neighborhoodMatches": 324,
-    "batteryMatches": 390,
+    "regionMatches": 394,
+    "neighborhoodMatches": 326,
+    "batteryMatches": 393,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,431 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 391,
-    "actualRegionMatches": 391,
-    "actualNeighborhoodMatches": 324,
+    "actualAreaMatches": 394,
+    "actualRegionMatches": 394,
+    "actualNeighborhoodMatches": 326,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224506967830",
+      "title": "인천 미추홀구 용현동 2023년식 토요타 GR86 델코 AGM60 출장배터리교체 가격 및 비용 안내｜주말 단거리 운행 차량 배터리 관리",
+      "url": "https://blog.naver.com/kang10107/224506967830",
+      "publishedAt": "2026-12-07",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224506967830.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfNjcg/MDAxNzk2NjEwMDYxMjg2.ff2Oze3Ndu54M1WF4h_MUUnsFXOcY74ElqBFbeB2IRog.wlGRhlq-W5gn6a7P2tSo2rRz5LV6L7t6Qj7KIWG2gCUg.JPEG/image-gr86-agm60-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 인천 미추홀구 용현동에서 배터리 교체를 진행한 2023년식 토요타 GR86입니다. 이번 차량에 장착한 제품은 델코 AGM60이며, 출장 교체 비용은 15만 5천원입니다. 자동차를 매일 운행하지 않고 주말에 장을 보거나 가까운 곳에 다녀오는 용도로만 사용하시는 분들도 계시죠. 주행거리가 많지 않으니 배터리도 오래 사용할 수 있을 것 같지만, 오히려 충전량이 부족해질 수 있는 운행 환경이기도 합니다. 오늘은 토요타 GR86 배터리 교체 과정과 함께 운행이 적은 차량의 배.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리교체",
+        "인천자동차배터리",
+        "용현동출장배터리",
+        "용현동자동차배터리",
+        "토요타배터리",
+        "토요타gr86배터리",
+        "gr86배터리교체",
+        "델코agm60",
+        "agm60",
+        "agm60가격",
+        "델코agm60가격",
+        "델코agm60교체비용",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": null,
+        "manufacturers": [],
+        "vehicle": null,
+        "vehicles": [],
+        "detailModels": [],
+        "vehicleHierarchy": [],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "michuhol-gu",
+          "regionName": "미추홀구",
+          "neighborhoodName": "용현동",
+          "label": "인천 미추홀구 용현동",
+          "urlPath": "/area/incheon/michuhol-gu/yonghyeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "michuhol-gu",
+            "regionName": "미추홀구",
+            "label": "인천 미추홀구",
+            "urlPath": "/area/incheon/michuhol-gu.html",
+            "matchedAlias": "미추홀구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "michuhol-gu",
+            "regionName": "미추홀구",
+            "name": "용현동",
+            "legalName": "인천광역시 미추홀구 용현동",
+            "label": "인천 미추홀구 용현동",
+            "urlPath": "/area/incheon/michuhol-gu/yonghyeon-dong.html",
+            "matchedAlias": "용현동"
+          }
+        ],
+        "batteryModels": [
+          "AGM60"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [],
+          "details": [],
+          "manufacturers": [],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/michuhol-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/michuhol-gu/yonghyeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm60.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "미추홀구 용현동에서 AGM60 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 0,
+        "vehicle": 0,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224506813733",
+      "title": "군포 군포동 2021년식 기아 카니발 하이리무진 델코 AGM80 출장배터리교체 가격 및 비용 안내｜운행 횟수가 줄어든 차량의 배터리 관리",
+      "url": "https://blog.naver.com/kang10107/224506813733",
+      "publishedAt": "2026-12-07",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224506813733.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfMjYg/MDAxNzk2NjAzMDI1NjMx.WHoVi4fnzW68ORoahY42h-JqjsF1s66xARMiF2ilryMg.2GMIoA41mhcn00j3hqJQByVnIZPiW2xwPDoiV8Sv7Xsg.JPEG/image-image-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 이번 출장배터리교체 차량은 2021년식 기아 카니발 하이리무진입니다. 경기 군포시 군포동에서 델코 AGM80 신품으로 교체했으며, 출장 장착 비용은 19만원입니다. 매일 사용하던 자동차를 가끔씩만 운행하게 되면 배터리도 더 오래 사용할 수 있을 것이라고 생각하기 쉽습니다. 하지만 자동차배터리는 사용하지 않는다고 무조건 아껴지는 부품은 아닙니다. 운행 횟수가 줄어들면 그만큼 충전할 기회도 줄어들기 때문인데요. 오늘은 카니발 하이리무진 배터리 교체와 함께 차량 사용 빈도가 달라졌.......",
+      "tags": [
+        "군포배터리",
+        "군포출장배터리",
+        "군포자동차배터리",
+        "군포출장배터리교체",
+        "카니발배터리",
+        "카니발배터리가격",
+        "카니발배터리교체비용",
+        "카니발배터리교체",
+        "카니발하이리무진배터리",
+        "델코agm80",
+        "델코agm80교체",
+        "agm80가격",
+        "agm80교체비용",
+        "일등밧데리",
+        "자동차배터리교체",
+        "출장배터리교체",
+        "출장배터리가격",
+        "자동차배터리가격",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "카니발",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "카니발",
+            "displayName": "카니발",
+            "urlPath": "/car-battery/kia/carnival.html",
+            "matchedAlias": "카니발",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "카니발",
+            "displayName": "카니발",
+            "urlPath": "/car-battery/kia/carnival.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "gunpo-si",
+          "regionName": "군포시",
+          "label": "경기 군포시",
+          "urlPath": "/area/gyeonggi/gunpo-si.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gunpo-si",
+            "regionName": "군포시",
+            "label": "경기 군포시",
+            "urlPath": "/area/gyeonggi/gunpo-si.html",
+            "matchedAlias": "군포"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/carnival.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/gunpo-si.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "경기 군포시에서 카니발 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224506809701",
+      "title": "송파 풍납동 2025년식 현대 팰리세이드 델코 AGM80 출장배터리교체 가격 및 비용 안내｜장기간 운행하지 않은 업무용 차량 배터리 관리",
+      "url": "https://blog.naver.com/kang10107/224506809701",
+      "publishedAt": "2026-12-07",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224506809701.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfMjAy/MDAxNzk2NjAyNzc0Njc3.b0WcgPaXpvu4UCKasfKFG5YDTPFHasBax_7mvsCB6Jcg.8sgIckgainq4MprGp5Cuvz-EiCaOvBWMS_BOI7KUpWkg.JPEG/image-image-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 서울 송파구 풍납동에서 배터리를 교체한 2025년식 현대 팰리세이드입니다. 장착 제품은 델코 AGM80이며, 출장 교체 비용은 19만원입니다. 업무용으로 사용하는 자동차는 업무 일정에 따라 매일 운행하기도 하고 한동안 주차해두기도 합니다. 운행을 쉬었던 차량을 다시 사용하게 된다면 배터리 상태부터 살펴보시는 것이 좋은데요. 차량을 사용하지 않았다고 해서 배터리까지 사용하지 않은 것은 아니기 때문입니다. 오늘은 팰리세이드 배터리 교체 내용과 함께 장기간.......",
+      "tags": [
+        "송파배터리",
+        "송파출장배터리",
+        "송파자동차배터리",
+        "풍납동출장배터리",
+        "팰리세이드배터리",
+        "팰리세이드배터리가격",
+        "팰리세이드배터리교체비용",
+        "델코agm80",
+        "agm80가격",
+        "agm80교체비용",
+        "델코agm80가격",
+        "출장배터리",
+        "자동차배터리",
+        "배터리교체",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "팰리세이드",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "팰리세이드",
+            "displayName": "팰리세이드",
+            "urlPath": "/car-battery/hyundai/palisade.html",
+            "matchedAlias": "팰리세이드",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "팰리세이드",
+            "displayName": "팰리세이드",
+            "urlPath": "/car-battery/hyundai/palisade.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "songpa-gu",
+          "regionName": "송파구",
+          "neighborhoodName": "풍납동",
+          "label": "서울 송파구 풍납동",
+          "urlPath": "/area/seoul/songpa-gu/pungnap-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "songpa-gu",
+            "regionName": "송파구",
+            "label": "서울 송파구",
+            "urlPath": "/area/seoul/songpa-gu.html",
+            "matchedAlias": "송파"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "songpa-gu",
+            "regionName": "송파구",
+            "name": "풍납동",
+            "legalName": "서울특별시 송파구 풍납동",
+            "label": "서울 송파구 풍납동",
+            "urlPath": "/area/seoul/songpa-gu/pungnap-dong.html",
+            "matchedAlias": "풍납동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/palisade.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/songpa-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/songpa-gu/pungnap-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "송파구 풍납동에서 팰리세이드 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224505760619",
       "title": "인천 부평 산곡동 2021년식 BMW 320i 바르타 AGM95 출장배터리교체 가격 및 비용 안내｜일등밧데리",
