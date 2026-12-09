@@ -1,7 +1,9 @@
 export const APPROVED_SMARTSTORE_URLS = Object.freeze([
   "https://smartstore.naver.com/battery1",
   "https://smartstore.naver.com/battery1/products/414050800",
-  "https://smartstore.naver.com/battery1/products/575288571"
+  "https://smartstore.naver.com/battery1/products/575288571",
+  "https://mkt.shopping.naver.com/link/6b189bc879262a3b6db7f9c5",
+  "https://mkt.shopping.naver.com/link/6b189bc879262a3b6db7f9c4"
 ]);
 
 const APPROVED_URL_SET = new Set(APPROVED_SMARTSTORE_URLS);
@@ -12,7 +14,7 @@ export function approvedSmartStoreUrl(value) {
   if (typeof value !== "string" || !APPROVED_URL_SET.has(value)) return null;
   try {
     const parsed = new URL(value);
-    if (parsed.protocol !== "https:" || parsed.hostname !== "smartstore.naver.com"
+    if (parsed.protocol !== "https:" || (parsed.hostname !== "smartstore.naver.com" && parsed.hostname !== "mkt.shopping.naver.com")
       || parsed.username || parsed.password || parsed.port || parsed.search || parsed.hash
       || parsed.href !== value) return null;
     return value;

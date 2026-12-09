@@ -13,13 +13,13 @@ import {
 } from "../js/smart-consult-store-open.js";
 
 const root = process.cwd();
-const urlPattern = /https:\/\/smartstore\.naver\.com\/battery1(?:\/products\/\d+)?/g;
+const urlPattern = /https:\/\/(?:smartstore\.naver\.com\/battery1(?:\/products\/\d+)?|mkt\.shopping\.naver\.com\/link\/[a-zA-Z0-9]+)/g;
 const urlCounts = new Map();
-const pinnedLines = execFileSync("git", ["grep", "-n", "-o", "-I", "-E", "https://smartstore\\.naver\\.com/battery1(/products/[0-9]+)?", "HEAD", "--", "*.html"], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 }).trim().split(/\r?\n/);
+const pinnedLines = execFileSync("git", ["grep", "-n", "-o", "-I", "-E", "https://(smartstore\\.naver\\.com/battery1(/products/[0-9]+)?|mkt\\.shopping\\.naver\\.com/link/[a-zA-Z0-9]+)", "HEAD", "--", "*.html"], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 }).trim().split(/\r?\n/);
 const pinnedByPath = new Map();
 const launcherPaths = new Set(execFileSync("git", ["grep", "-l", "smart-consult-launcher\\.js", "HEAD", "--", "*.html"], { encoding: "utf8" }).trim().split(/\r?\n/).map(row => row.replace(/^HEAD:/, "")));
 for (const line of pinnedLines) {
-  const match = line.match(/^HEAD:(.*?):\d+:(https:\/\/smartstore\.naver\.com\/battery1(?:\/products\/\d+)?)$/);
+  const match = line.match(/^HEAD:(.*?):\d+:(https:\/\/(?:smartstore\.naver\.com\/battery1(?:\/products\/\d+)?|mkt\.shopping\.naver\.com\/link\/[a-zA-Z0-9]+))$/);
   assert.ok(match, `Unexpected git grep ledger row: ${line}`);
   const [, path, url] = match;
   const urls = pinnedByPath.get(path) || [];
@@ -37,12 +37,25 @@ for (const [path, urls] of pinnedByPath) {
 const expectedUrls = [
   "https://smartstore.naver.com/battery1",
   "https://smartstore.naver.com/battery1/products/414050800",
-  "https://smartstore.naver.com/battery1/products/575288571"
+  "https://smartstore.naver.com/battery1/products/575288571",
+  "https://mkt.shopping.naver.com/link/6b189bc879262a3b6db7f9c5",
+  "https://mkt.shopping.naver.com/link/6b189bc879262a3b6db7f9c4"
 ];
 assert.deepEqual([...urlCounts.keys()].sort(), [...expectedUrls].sort());
 assert.deepEqual([...APPROVED_SMARTSTORE_URLS].sort(), [...expectedUrls].sort());
 const ledger = [...urlCounts].sort(([a], [b]) => a.localeCompare(b)).map(([url, count]) => `${url}\t${count}`).join("\n") + "\n";
 const ledgerSha256 = crypto.createHash("sha256").update(ledger).digest("hex");
+
+const homepage = fs.readFileSync("index.html", "utf8");
+assert.deepEqual([...homepage.matchAll(/class="quick-link-card" href="([^"]+)"/g)].map(match => match[1]), expectedUrls.slice(3));
+for (const url of expectedUrls.slice(3)) {
+  assert.equal(urlCounts.get(url), 1, "marketing links are limited to their respective homepage buttons");
+  assert.equal(approvedSmartStoreUrl(url), url);
+  assert.equal(approvedSmartStoreUrl(url + "?test=1"), null);
+  assert.ok(naverAndroidInAppBrowserIntent(url).endsWith(encodeURIComponent(url) + ";end"));
+  assert.equal(new URL(naverInAppBrowserUrl(url)).searchParams.get("url"), url);
+}
+assert.equal(approvedSmartStoreUrl("https://mkt.shopping.naver.com/link/not-approved"), null);
 
 const din = expectedUrls[1];
 assert.equal(approvedSmartStoreUrl(din), din);
