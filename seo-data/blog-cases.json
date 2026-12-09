@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-08T13:36:08.156Z",
+  "syncedAt": "2026-12-09T15:20:41.111Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 2,
-    "preservedPreviousPosts": 511,
-    "duplicateRemoved": 48,
-    "thumbnailSuccess": 513,
+    "newPosts": 1,
+    "preservedPreviousPosts": 513,
+    "duplicateRemoved": 49,
+    "thumbnailSuccess": 514,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 464,
-    "vehicleMatches": 437,
-    "detailMatches": 109,
-    "regionMatches": 396,
-    "neighborhoodMatches": 328,
-    "batteryMatches": 395,
+    "manufacturerMatches": 465,
+    "vehicleMatches": 438,
+    "detailMatches": 110,
+    "regionMatches": 397,
+    "neighborhoodMatches": 329,
+    "batteryMatches": 396,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,185 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 396,
-    "actualRegionMatches": 396,
-    "actualNeighborhoodMatches": 328,
+    "actualAreaMatches": 397,
+    "actualRegionMatches": 397,
+    "actualNeighborhoodMatches": 329,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224509576994",
+      "title": "인천 남동구 간석동 2020년식 기아 K5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜며칠간 주차할 때 블랙박스와 배터리 관리",
+      "url": "https://blog.naver.com/kang10107/224509576994",
+      "publishedAt": "2026-12-09",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224509576994.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMTQ1/MDAxNzk2NzgwMzQ0MzAy.u5_Qw5YerjmVGBxvFoyaA2mbhei10ca58i5NjrC2IF0g.oSWurZsESnNceI7U-WjEWF5LCFWojkrzc8rsGwgjSMkg.JPEG/image-k5-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 인천 남동구 간석동에서 배터리를 교체한 2020년식 기아 K5입니다. 이번 작업에 사용한 제품은 델코 AGM70이며, 출장 교체 비용은 17만원입니다. 평소에는 자동차를 자주 운행하지만 개인 일정에 따라 며칠씩 차를 세워두는 경우도 있으실 텐데요. 이럴 때 블랙박스 주차녹화를 평소와 똑같이 사용해도 괜찮을지 궁금하실 수 있습니다. 자동차를 운행하는 일정이 달라졌다면 주차 중 전기를 사용하는 장치의 설정도 한 번 살펴보시는 것이 좋습니다. --- 며칠 동안.......",
+      "tags": [
+        "인천배터리",
+        "인천자동차배터리",
+        "인천출장배터리",
+        "인천배터리교체",
+        "남동구배터리",
+        "남동구배터리가격",
+        "간석동배터리",
+        "간석동출장배터리",
+        "k5배터리",
+        "k5배터리가격",
+        "k5배터리교체",
+        "k5배터리교체비용",
+        "델코agm70",
+        "agm70",
+        "k5dl3배터리",
+        "agm70가격",
+        "일등밧데리",
+        "자동차배터리교체",
+        "출장배터리교체",
+        "자동차배터리가격",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K5",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "matchedAlias": "K5",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayVehicleName": "K5",
+            "label": "DL3",
+            "slug": "dl3",
+            "urlPath": "/car-battery/kia/k5/dl3.html",
+            "vehicleUrlPath": "/car-battery/kia/k5.html",
+            "matchedAlias": "DL3"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "namdong-gu",
+          "regionName": "남동구",
+          "neighborhoodName": "간석동",
+          "label": "인천 남동구 간석동",
+          "urlPath": "/area/incheon/namdong-gu/ganseok-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "namdong-gu",
+            "regionName": "남동구",
+            "label": "인천 남동구",
+            "urlPath": "/area/incheon/namdong-gu.html",
+            "matchedAlias": "남동구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "namdong-gu",
+            "regionName": "남동구",
+            "name": "간석동",
+            "legalName": "인천광역시 남동구 간석동",
+            "label": "인천 남동구 간석동",
+            "urlPath": "/area/incheon/namdong-gu/ganseok-dong.html",
+            "matchedAlias": "간석동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k5.html"
+          ],
+          "details": [
+            "/car-battery/kia/k5/dl3.html"
+          ],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/namdong-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/namdong-gu/ganseok-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "남동구 간석동에서 K5 DL3 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224508272248",
       "title": "의왕 내손동 2023년식 현대 그랜저IG 델코 AGM70 출장배터리교체 가격 및 비용 안내｜블랙박스 주차녹화 시간 감소와 배터리 점검",
