@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-10T00:43:21.762Z",
+  "syncedAt": "2026-12-10T17:10:19.889Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 1,
-    "preservedPreviousPosts": 514,
-    "duplicateRemoved": 49,
-    "thumbnailSuccess": 515,
+    "newPosts": 2,
+    "preservedPreviousPosts": 515,
+    "duplicateRemoved": 48,
+    "thumbnailSuccess": 517,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 466,
-    "vehicleMatches": 439,
-    "detailMatches": 110,
-    "regionMatches": 398,
-    "neighborhoodMatches": 330,
-    "batteryMatches": 397,
+    "manufacturerMatches": 468,
+    "vehicleMatches": 441,
+    "detailMatches": 112,
+    "regionMatches": 400,
+    "neighborhoodMatches": 332,
+    "batteryMatches": 399,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,353 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 398,
-    "actualRegionMatches": 398,
-    "actualNeighborhoodMatches": 330,
+    "actualAreaMatches": 400,
+    "actualRegionMatches": 400,
+    "actualNeighborhoodMatches": 332,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224510799222",
+      "title": "인천 계양구 계산동 2014년식 현대 싼타페DM 델코 AGM80 출장배터리교체 가격 및 비용 안내｜시동을 끈 상태에서 휴대폰 충전과 배터리 방전",
+      "url": "https://blog.naver.com/kang10107/224510799222",
+      "publishedAt": "2026-12-10",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224510799222.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMTA5/MDAxNzk2ODYyOTczNzE5.xbqnEp2GtNnT42WTnOXSq_UL66uiM9PA-niJMix4W4kg.snEMvAV1SF6T839yKEKhptjDa5dUaWh8i2juqHxJcmgg.JPEG/image-dm-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 이번에 소개해 드릴 차량은 인천 계양구 계산동에서 배터리를 교체한 2014년식 현대 싼타페DM입니다. 교체 제품은 델코 AGM80이며, 출장 장착 비용은 19만원입니다. 자동차 안에서 잠시 기다리는 동안 시동을 끄고 휴대폰을 충전하는 경우가 있으시죠? 휴대폰 정도는 충전해도 자동차배터리에 큰 영향이 없을 것 같지만, 차량의 전원 공급 방식과 사용시간에 따라 배터리 전력이 소비될 수 있습니다. 그렇다면 휴대폰을 충전하는 행동이 실제로 배터리 방전에 영향을 줄 수 있는지 알아보겠습니다.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "계양구배터리",
+        "계산동출장배터리",
+        "싼타페배터리",
+        "싼타페dm배터리",
+        "싼타페배터리가격",
+        "싼타페배터리교체비용",
+        "싼타페dm배터리가격",
+        "델코agm80",
+        "델코agm80가격",
+        "델코agm80교체비용",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "일등밧데리",
+        "배터리교체비용",
+        "자동차배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "싼타페",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "싼타페",
+            "displayName": "싼타페",
+            "urlPath": "/car-battery/hyundai/santafe.html",
+            "matchedAlias": "싼타페",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "싼타페",
+            "displayVehicleName": "싼타페",
+            "label": "DM",
+            "slug": "dm",
+            "urlPath": "/car-battery/hyundai/santafe/dm.html",
+            "vehicleUrlPath": "/car-battery/hyundai/santafe.html",
+            "matchedAlias": "DM"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "싼타페",
+            "displayName": "싼타페",
+            "urlPath": "/car-battery/hyundai/santafe.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "gyeyang-gu",
+          "regionName": "계양구",
+          "neighborhoodName": "계산동",
+          "label": "인천 계양구 계산동",
+          "urlPath": "/area/incheon/gyeyang-gu/gyesan-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "gyeyang-gu",
+            "regionName": "계양구",
+            "label": "인천 계양구",
+            "urlPath": "/area/incheon/gyeyang-gu.html",
+            "matchedAlias": "계양구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "gyeyang-gu",
+            "regionName": "계양구",
+            "name": "계산동",
+            "legalName": "인천광역시 계양구 계산동",
+            "label": "인천 계양구 계산동",
+            "urlPath": "/area/incheon/gyeyang-gu/gyesan-dong.html",
+            "matchedAlias": "계산동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/santafe.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/santafe/dm.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/gyeyang-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/gyeyang-gu/gyesan-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "계양구 계산동에서 싼타페 DM AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224510793345",
+      "title": "과천 중앙동 2022년식 현대 쏘나타 DN8 델코 AGM70 출장배터리교체 가격 및 비용 안내｜시동을 끈 상태에서 전기를 사용하면 방전될까요?",
+      "url": "https://blog.naver.com/kang10107/224510793345",
+      "publishedAt": "2026-12-10",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224510793345.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjQz/MDAxNzk2ODYyNjI0Mjk5.d6bk1RTmKbOH60kxm9ZxK3YNksgWO1sGJC1VjRO-zT4g.iyxu_vdlcLBA90zoSdgF1bmifjftz3PrveqkA7dyc84g.JPEG/image-dn8-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 경기 과천시 중앙동에서 배터리를 교체한 2022년식 현대 쏘나타 DN8입니다. 장착 제품은 델코 AGM70이며, 출장 교체 비용은 17만원입니다. 자동차 안에서 누군가를 기다리거나 잠시 휴식을 취하면서 시동은 끄고 음악을 듣거나 휴대전화를 충전하는 경우가 있으시죠. 엔진을 작동시키지 않으니 연료는 사용하지 않지만, 전기장치가 작동하고 있다면 배터리에 저장된 전기는 소비될 수 있습니다. 오늘은 쏘나타 DN8 배터리 교체 과정과 함께 시동을 끈 상태에서 전기를 사.......",
+      "tags": [
+        "과천배터리",
+        "과천출장배터리",
+        "과천자동차배터리",
+        "중앙동출장배터리",
+        "현대쏘나타배터리",
+        "쏘나타배터리",
+        "쏘나타배터리가격",
+        "쏘나타배터리교체",
+        "쏘나타dn8배터리",
+        "쏘나타dn8배터리가격",
+        "dn8배터리교체",
+        "델코agm70",
+        "agm70가격",
+        "agm70교체비용",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체가격",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "쏘나타",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayName": "쏘나타",
+            "urlPath": "/car-battery/hyundai/sonata.html",
+            "matchedAlias": "쏘나타",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayVehicleName": "쏘나타",
+            "label": "DN8",
+            "slug": "dn8",
+            "urlPath": "/car-battery/hyundai/sonata/dn8.html",
+            "vehicleUrlPath": "/car-battery/hyundai/sonata.html",
+            "matchedAlias": "DN8"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayName": "쏘나타",
+            "urlPath": "/car-battery/hyundai/sonata.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "gwacheon-si",
+          "regionName": "과천시",
+          "neighborhoodName": "중앙동",
+          "label": "경기 과천시 중앙동",
+          "urlPath": "/area/gyeonggi/gwacheon-si/jungang-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gwacheon-si",
+            "regionName": "과천시",
+            "label": "경기 과천시",
+            "urlPath": "/area/gyeonggi/gwacheon-si.html",
+            "matchedAlias": "과천"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "gwacheon-si",
+            "regionName": "과천시",
+            "name": "중앙동",
+            "legalName": "경기도 과천시 중앙동",
+            "label": "경기 과천시 중앙동",
+            "urlPath": "/area/gyeonggi/gwacheon-si/jungang-dong.html",
+            "matchedAlias": "중앙동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/sonata.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/sonata/dn8.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/gwacheon-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/gwacheon-si/jungang-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "과천시 중앙동에서 쏘나타 DN8 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224510787819",
       "title": "강동구 명일동 2019년식 제네시스 G70 3.3T 바르타 AGM95 출장배터리교체 가격 및 비용 안내｜블랙박스 전원 종료와 배터리 상태 확인",
