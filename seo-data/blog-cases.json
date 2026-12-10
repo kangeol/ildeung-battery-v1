@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-09T15:20:41.111Z",
+  "syncedAt": "2026-12-10T00:43:21.762Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 513,
+    "preservedPreviousPosts": 514,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 514,
+    "thumbnailSuccess": 515,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 465,
-    "vehicleMatches": 438,
+    "manufacturerMatches": 466,
+    "vehicleMatches": 439,
     "detailMatches": 110,
-    "regionMatches": 397,
-    "neighborhoodMatches": 329,
-    "batteryMatches": 396,
+    "regionMatches": 398,
+    "neighborhoodMatches": 330,
+    "batteryMatches": 397,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,164 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 397,
-    "actualRegionMatches": 397,
-    "actualNeighborhoodMatches": 329,
+    "actualAreaMatches": 398,
+    "actualRegionMatches": 398,
+    "actualNeighborhoodMatches": 330,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224510787819",
+      "title": "강동구 명일동 2019년식 제네시스 G70 3.3T 바르타 AGM95 출장배터리교체 가격 및 비용 안내｜블랙박스 전원 종료와 배터리 상태 확인",
+      "url": "https://blog.naver.com/kang10107/224510787819",
+      "publishedAt": "2026-12-10",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224510787819.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjUg/MDAxNzk2ODYyMzAzNDM5.Uf5mYFy32E94l57UY4B1PTXAxosyYjWSNfnzpxdC5OIg.qCYhgzVWHIxKI3skH2EZ6EyyNNXTsGOVDCLFDy0uqSkg.JPEG/image-g70-3-3t-agm95-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 서울 강동구 명일동에서 배터리를 교체한 2019년식 제네시스 G70 3.3T입니다. 이번 작업에는 바르타 AGM95를 사용했으며, 배터리 등록 작업을 포함한 출장 교체 비용은 27만원입니다. 주차해 둔 자동차의 블랙박스를 확인했는데 전원이 꺼져 있다면 블랙박스가 고장 난 것인지, 자동차배터리가 약해진 것인지 궁금하실 텐데요. 사실 블랙박스가 스스로 작동을 멈추는 것이 배터리를 보호하기 위한 정상적인 동작일 수도 있습니다. 오늘은 G70 배터리 교체 과정과 함께 이.......",
+      "tags": [
+        "강동구배터리",
+        "강동구출장배터리",
+        "강동구자동차배터리",
+        "명일동배터리",
+        "바르타배터리",
+        "바르타agm95",
+        "바르타agm95가격",
+        "바르타agm95교체비용",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "일등밧데리",
+        "자동차배터리가격",
+        "출장배터리가격",
+        "바르타배터리가격"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "제네시스",
+        "manufacturers": [
+          {
+            "id": "genesis",
+            "name": "제네시스"
+          }
+        ],
+        "vehicle": "G70",
+        "vehicles": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G70",
+            "displayName": "G70",
+            "urlPath": "/car-battery/genesis/g70.html",
+            "matchedAlias": "G70",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G70",
+            "displayName": "G70",
+            "urlPath": "/car-battery/genesis/g70.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "gangdong-gu",
+          "regionName": "강동구",
+          "neighborhoodName": "명일동",
+          "label": "서울 강동구 명일동",
+          "urlPath": "/area/seoul/gangdong-gu/myeongil-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gangdong-gu",
+            "regionName": "강동구",
+            "label": "서울 강동구",
+            "urlPath": "/area/seoul/gangdong-gu.html",
+            "matchedAlias": "강동구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gangdong-gu",
+            "regionName": "강동구",
+            "name": "명일동",
+            "legalName": "서울특별시 강동구 명일동",
+            "label": "서울 강동구 명일동",
+            "urlPath": "/area/seoul/gangdong-gu/myeongil-dong.html",
+            "matchedAlias": "명일동"
+          }
+        ],
+        "batteryModels": [
+          "AGM95"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/genesis/g70.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/genesis.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/gangdong-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/gangdong-gu/myeongil-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm95.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "강동구 명일동에서 G70 AGM95 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224509576994",
       "title": "인천 남동구 간석동 2020년식 기아 K5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜며칠간 주차할 때 블랙박스와 배터리 관리",
