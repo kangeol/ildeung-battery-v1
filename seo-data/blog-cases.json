@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-10T17:10:19.889Z",
+  "syncedAt": "2026-12-11T02:50:23.539Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 2,
-    "preservedPreviousPosts": 515,
-    "duplicateRemoved": 48,
-    "thumbnailSuccess": 517,
+    "newPosts": 1,
+    "preservedPreviousPosts": 517,
+    "duplicateRemoved": 49,
+    "thumbnailSuccess": 518,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 468,
-    "vehicleMatches": 441,
-    "detailMatches": 112,
-    "regionMatches": 400,
-    "neighborhoodMatches": 332,
-    "batteryMatches": 399,
+    "manufacturerMatches": 469,
+    "vehicleMatches": 442,
+    "detailMatches": 113,
+    "regionMatches": 401,
+    "neighborhoodMatches": 333,
+    "batteryMatches": 400,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,183 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 400,
-    "actualRegionMatches": 400,
-    "actualNeighborhoodMatches": 332,
+    "actualAreaMatches": 401,
+    "actualRegionMatches": 401,
+    "actualNeighborhoodMatches": 333,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224512062653",
+      "title": "마포구 아현동 2021년식 현대 투싼 NX4 델코 AGM80 출장배터리교체 가격 및 비용 안내｜실내등을 켜둔 뒤 방전됐다면 교체해야 할까요?",
+      "url": "https://blog.naver.com/kang10107/224512062653",
+      "publishedAt": "2026-12-11",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224512062653.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTFfMTg3/MDAxNzk2OTQ4MDI5MzQ2.xJnqi6MB94xQSN92Da3jdsnRWKluvMV6tdzK0IDFYiYg.6wjtcL6CXLyPZFcs-EE7tul7o5g82heonCs851Ed9xIg.JPEG/image-nx4-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 이번에 소개해 드릴 차량은 서울 마포구 아현동에서 작업한 2021년식 현대 투싼 NX4입니다. 오늘 교체에 사용한 배터리는 델코 AGM80으로, 출장 장착까지 포함해 19만원에 진행한 작업입니다. 자동차에서 내릴 때 실내등을 끄는 것을 깜빡하는 경우가 있죠. 나중에 시동이 걸리지 않으면 실내등 때문에 전기가 부족해진 것인지, 배터리가 아예 못 쓰게 된 것인지 궁금하실 텐데요. 배터리가 방전됐다고 해서 모두 고장 난 것은 아닙니다. 오늘은 이런 경우에 어떻게 판단하면 좋은지 교체 사진과.......",
+      "tags": [
+        "마포구배터리",
+        "마포구자동차배터리",
+        "마포배터리",
+        "마포구출장배터리",
+        "아현동출장배터리",
+        "투싼배터리",
+        "투싼배터리가격",
+        "투싼nx4배터리",
+        "투싼nx4배터리교체비용",
+        "투싼nx4배터리교체",
+        "투싼nx4배터리가격",
+        "델코agm80",
+        "델코agm80가격",
+        "델코agm80교체비용",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "투싼",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayName": "투싼",
+            "urlPath": "/car-battery/hyundai/tucson.html",
+            "matchedAlias": "투싼",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayVehicleName": "투싼",
+            "label": "NX4",
+            "slug": "nx4",
+            "urlPath": "/car-battery/hyundai/tucson/nx4.html",
+            "vehicleUrlPath": "/car-battery/hyundai/tucson.html",
+            "matchedAlias": "NX4"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayName": "투싼",
+            "urlPath": "/car-battery/hyundai/tucson.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "mapo-gu",
+          "regionName": "마포구",
+          "neighborhoodName": "아현동",
+          "label": "서울 마포구 아현동",
+          "urlPath": "/area/seoul/mapo-gu/ahyeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "mapo-gu",
+            "regionName": "마포구",
+            "label": "서울 마포구",
+            "urlPath": "/area/seoul/mapo-gu.html",
+            "matchedAlias": "마포구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "mapo-gu",
+            "regionName": "마포구",
+            "name": "아현동",
+            "legalName": "서울특별시 마포구 아현동",
+            "label": "서울 마포구 아현동",
+            "urlPath": "/area/seoul/mapo-gu/ahyeon-dong.html",
+            "matchedAlias": "아현동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/tucson.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/tucson/nx4.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/mapo-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/mapo-gu/ahyeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "마포구 아현동에서 투싼 NX4 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224510799222",
       "title": "인천 계양구 계산동 2014년식 현대 싼타페DM 델코 AGM80 출장배터리교체 가격 및 비용 안내｜시동을 끈 상태에서 휴대폰 충전과 배터리 방전",
