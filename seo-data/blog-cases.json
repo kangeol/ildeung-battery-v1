@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-12T03:40:33.476Z",
+  "syncedAt": "2026-12-12T17:13:29.580Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 519,
+    "preservedPreviousPosts": 520,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 520,
+    "thumbnailSuccess": 521,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 471,
-    "vehicleMatches": 444,
+    "manufacturerMatches": 472,
+    "vehicleMatches": 445,
     "detailMatches": 114,
-    "regionMatches": 403,
-    "neighborhoodMatches": 334,
-    "batteryMatches": 402,
+    "regionMatches": 404,
+    "neighborhoodMatches": 335,
+    "batteryMatches": 403,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,173 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 403,
-    "actualRegionMatches": 403,
-    "actualNeighborhoodMatches": 334,
+    "actualAreaMatches": 404,
+    "actualRegionMatches": 404,
+    "actualNeighborhoodMatches": 335,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224513242976",
+      "title": "양천구 신월동 2019년식 제네시스 G90 델코 AGM105 출장배터리교체 가격 및 비용 안내｜전기용품 설치 후 배터리 방전이 잦아졌다면?",
+      "url": "https://blog.naver.com/kang10107/224513242976",
+      "publishedAt": "2026-12-12",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224513242976.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMTgz/MDAxNzk3MDM0Mzg5NTQ1.xT_G7HqKE4rwxaFHz-26rPpmCFEcfX8FahzrjA7jomgg.gPriXsGf4TAorrI4eMjFQnmHCmEMfMstI9J_Eh_b9Fog.JPEG/image-g90-agm105-sinwol-dong-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 보여드릴 출장 작업 차량은 2019년식 제네시스 G90입니다. 서울 양천구 신월동에서 델코 AGM105 신품으로 교체했으며, 배터리 등록 작업까지 포함한 비용은 33만원입니다. 자동차에 새로운 블랙박스나 추가 전기용품을 설치하고 나면 이전보다 배터리가 빨리 방전되는 것 같아 걱정하시는 분들이 계십니다. 그렇다고 어렵게 설치한 장치를 바로 제거하거나 배터리 용량부터 늘려야 하는 것은 아닌데요. 설치하기 전과 후에 자동차의 전기 사용 환경이 어떻게 달라졌는지 살펴보는 것이 먼저.......",
+      "tags": [
+        "양천구배터리",
+        "양천구출장배터리",
+        "양천구자동차배터리",
+        "신월동배터리",
+        "신월동출장배터리",
+        "제네시스배터리",
+        "제네시스g90배터리",
+        "제네시스g90배터리가격",
+        "제네시스배터리가격",
+        "제네시스배터리교체비용",
+        "g90배터리가격",
+        "g90배터리교체",
+        "델코agm105배터리",
+        "델코agm105",
+        "델코agm105교체",
+        "agm105",
+        "agm105배터리",
+        "agm105가격",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "제네시스",
+        "manufacturers": [
+          {
+            "id": "genesis",
+            "name": "제네시스"
+          }
+        ],
+        "vehicle": "G90",
+        "vehicles": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G90",
+            "displayName": "G90",
+            "urlPath": "/car-battery/genesis/g90.html",
+            "matchedAlias": "G90",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G90",
+            "displayName": "G90",
+            "urlPath": "/car-battery/genesis/g90.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "yangcheon-gu",
+          "regionName": "양천구",
+          "neighborhoodName": "신월동",
+          "label": "서울 양천구 신월동",
+          "urlPath": "/area/seoul/yangcheon-gu/sinwol-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "yangcheon-gu",
+            "regionName": "양천구",
+            "label": "서울 양천구",
+            "urlPath": "/area/seoul/yangcheon-gu.html",
+            "matchedAlias": "양천구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "yangcheon-gu",
+            "regionName": "양천구",
+            "name": "신월동",
+            "legalName": "서울특별시 양천구 신월동",
+            "label": "서울 양천구 신월동",
+            "urlPath": "/area/seoul/yangcheon-gu/sinwol-dong.html",
+            "matchedAlias": "신월동"
+          }
+        ],
+        "batteryModels": [
+          "AGM105"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/genesis/g90.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/genesis.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/yangcheon-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/yangcheon-gu/sinwol-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm105.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "양천구 신월동에서 G90 AGM105 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224513239807",
       "title": "인천 검단구 불로대곡동 2024년식 KGM 렉스턴 스포츠 쿨맨 델코 AGM80 출장배터리교체 가격 및 비용 안내｜시동 전 실내 전원이 불안정하다면?",
