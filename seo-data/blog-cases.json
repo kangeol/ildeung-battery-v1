@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-11T02:50:23.539Z",
+  "syncedAt": "2026-12-12T02:46:46.915Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 517,
+    "preservedPreviousPosts": 518,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 518,
+    "thumbnailSuccess": 519,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 469,
-    "vehicleMatches": 442,
+    "manufacturerMatches": 470,
+    "vehicleMatches": 443,
     "detailMatches": 113,
-    "regionMatches": 401,
-    "neighborhoodMatches": 333,
-    "batteryMatches": 400,
+    "regionMatches": 402,
+    "neighborhoodMatches": 334,
+    "batteryMatches": 401,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,173 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 401,
-    "actualRegionMatches": 401,
-    "actualNeighborhoodMatches": 333,
+    "actualAreaMatches": 402,
+    "actualRegionMatches": 402,
+    "actualNeighborhoodMatches": 334,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224513235492",
+      "title": "수원 권선구 세류동 2018년식 아우디 A6 55TDI 델코 AGM95 출장배터리교체 가격 및 비용 안내｜일등밧데리",
+      "url": "https://blog.naver.com/kang10107/224513235492",
+      "publishedAt": "2026-12-12",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224513235492.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMzEg/MDAxNzk3MDMzNzUwNTky.Db8ymLQM4rkZoPjkDuj7imewnETKeOZziSDLf11gzuIg.s_t96vgkgcWUYgGs9FVV3gaI_jdlJa92ZPgtN3HBYywg.JPEG/image-a6-55tdi-agm95-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘은 경기 수원시 권선구 세류동에서 진행한 아우디 A6 배터리 교체 작업을 소개해 드리겠습니다. 2018년식 A6 55TDI 차량으로, 델코 AGM95 신품 장착과 배터리 등록 작업을 포함해 22만원에 진행한 작업입니다. 자동차가 방전되면 보통 점프 시동을 받아보시는데요. 그런데 외부 전원의 도움을 받아도 시동이 걸리지 않는다면 어떻게 해야 할까요? 배터리가 완전히 못 쓰게 된 것인지, 다른 곳에 문제가 있는 것인지 운전자분이 직접 판단하기는 쉽지 않습니다. 오늘은 아우디 A6 교체 사진과.......",
+      "tags": [
+        "수원배터리",
+        "수원출장배터리",
+        "수원자동차배터리",
+        "수원배터리교체",
+        "세류동출장배터리",
+        "아우디배터리",
+        "아우디배터리가격",
+        "아우디a6배터리",
+        "아우디a6배터리교체",
+        "아우디a6배터리교체비용",
+        "델코agm95",
+        "델코agm95가격",
+        "델코agm95교체비용",
+        "델코agm95배터리",
+        "agm95가격",
+        "agm95교체",
+        "일등밧데리",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "자동차배터리",
+        "자동차배터리가격",
+        "출장배터리가격"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "아우디",
+        "manufacturers": [
+          {
+            "id": "audi",
+            "name": "아우디"
+          }
+        ],
+        "vehicle": "아우디 A6",
+        "vehicles": [
+          {
+            "manufacturerId": "audi",
+            "manufacturerName": "아우디",
+            "vehicleName": "A6",
+            "displayName": "아우디 A6",
+            "urlPath": "/car-battery/audi/a6.html",
+            "matchedAlias": "아우디 A6",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "audi",
+            "manufacturerName": "아우디",
+            "vehicleName": "A6",
+            "displayName": "아우디 A6",
+            "urlPath": "/car-battery/audi/a6.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "suwon-si",
+          "regionName": "수원시",
+          "neighborhoodName": "세류동",
+          "label": "경기 수원시 세류동",
+          "urlPath": "/area/gyeonggi/suwon-si/seryu-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "suwon-si",
+            "regionName": "수원시",
+            "label": "경기 수원시",
+            "urlPath": "/area/gyeonggi/suwon-si.html",
+            "matchedAlias": "수원"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "suwon-si",
+            "regionName": "수원시",
+            "name": "세류동",
+            "legalName": "경기도 수원시 권선구 세류동",
+            "label": "경기 수원시 세류동",
+            "urlPath": "/area/gyeonggi/suwon-si/seryu-dong.html",
+            "matchedAlias": "세류동"
+          }
+        ],
+        "batteryModels": [
+          "AGM95"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/audi/a6.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/audi.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/suwon-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/suwon-si/seryu-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm95.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "수원시 세류동에서 아우디 A6 AGM95 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224512062653",
       "title": "마포구 아현동 2021년식 현대 투싼 NX4 델코 AGM80 출장배터리교체 가격 및 비용 안내｜실내등을 켜둔 뒤 방전됐다면 교체해야 할까요?",
