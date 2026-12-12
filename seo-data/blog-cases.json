@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-12T02:46:46.915Z",
+  "syncedAt": "2026-12-12T03:40:33.476Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 518,
+    "preservedPreviousPosts": 519,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 519,
+    "thumbnailSuccess": 520,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 470,
-    "vehicleMatches": 443,
-    "detailMatches": 113,
-    "regionMatches": 402,
+    "manufacturerMatches": 471,
+    "vehicleMatches": 444,
+    "detailMatches": 114,
+    "regionMatches": 403,
     "neighborhoodMatches": 334,
-    "batteryMatches": 401,
+    "batteryMatches": 402,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,175 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 402,
-    "actualRegionMatches": 402,
+    "actualAreaMatches": 403,
+    "actualRegionMatches": 403,
     "actualNeighborhoodMatches": 334,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224513239807",
+      "title": "인천 검단구 불로대곡동 2024년식 KGM 렉스턴 스포츠 쿨맨 델코 AGM80 출장배터리교체 가격 및 비용 안내｜시동 전 실내 전원이 불안정하다면?",
+      "url": "https://blog.naver.com/kang10107/224513239807",
+      "publishedAt": "2026-12-12",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224513239807.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMjM3/MDAxNzk3MDM0MTA3MTU5.e1ohk-42_2Q05nUi-p4ckrJG17YDdS_T6DTgiZNY-W4g.RAF3CpJ0iuisMuLrkLn7oMVHJh62NoZZ9iVX_uyEtfQg.JPEG/image-kgm-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 인천 검단구 불로대곡동에서 작업한 2024년식 KGM 렉스턴 스포츠 쿨맨입니다. 교체에 사용한 제품은 델코 AGM80이며, 배터리 등록 작업까지 포함해 19만원에 진행한 작업입니다. 자동차에 탑승했는데 계기판이나 실내등에 전원이 들어왔다가 갑자기 꺼진다면 배터리부터 의심하게 되실 텐데요. 전기가 아예 들어오지 않는 것도 아니고 들어왔다가 꺼지니 더욱 헷갈릴 수 있습니다. 이런 경우 배터리에 전기가 부족한 것인지, 전기가 전달되는 과정에 문제가 있는 것인지.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리가격",
+        "인천출장배터리교체비용",
+        "인천자동차배터리가격",
+        "인천자동차배터리교체비용",
+        "검단구배터리",
+        "검단구출장배터리",
+        "검단배터리",
+        "검단출장배터리",
+        "불로대곡동배터리",
+        "kgm배터리",
+        "kgm배터리가격",
+        "렉스턴배터리",
+        "렉스턴배터리가격",
+        "렉스턴배터리교체비용",
+        "델코agm80",
+        "델코agm80가격",
+        "델코agm80교체비용",
+        "agm80가격",
+        "agm80교체비용",
+        "출장배터리교체",
+        "출장배터리교체가격",
+        "출장배터리교체비용",
+        "배터리교체비용",
+        "출장배터리가격",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "KG모빌리티",
+        "manufacturers": [
+          {
+            "id": "kgm",
+            "name": "KG모빌리티"
+          }
+        ],
+        "vehicle": "렉스턴",
+        "vehicles": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "렉스턴",
+            "displayName": "렉스턴",
+            "urlPath": "/car-battery/kgm/rexton.html",
+            "matchedAlias": "렉스턴",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "렉스턴",
+            "displayVehicleName": "렉스턴",
+            "label": "렉스턴 스포츠",
+            "slug": "rexton-sport",
+            "urlPath": "/car-battery/kgm/rexton/rexton-sport.html",
+            "vehicleUrlPath": "/car-battery/kgm/rexton.html",
+            "matchedAlias": "렉스턴 스포츠"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "렉스턴",
+            "displayName": "렉스턴",
+            "urlPath": "/car-battery/kgm/rexton.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "geomdan-gu",
+          "regionName": "검단구",
+          "label": "인천 검단구",
+          "urlPath": "/area/incheon/geomdan-gu.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "geomdan-gu",
+            "regionName": "검단구",
+            "label": "인천 검단구",
+            "urlPath": "/area/incheon/geomdan-gu.html",
+            "matchedAlias": "검단구"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kgm/rexton.html"
+          ],
+          "details": [
+            "/car-battery/kgm/rexton/rexton-sport.html"
+          ],
+          "manufacturers": [
+            "/car-battery/kgm.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/geomdan-gu.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "인천 검단구에서 렉스턴 렉스턴 스포츠 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
     {
       "id": "224513235492",
       "title": "수원 권선구 세류동 2018년식 아우디 A6 55TDI 델코 AGM95 출장배터리교체 가격 및 비용 안내｜일등밧데리",
