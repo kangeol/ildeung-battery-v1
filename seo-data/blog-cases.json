@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-12T17:13:29.580Z",
+  "syncedAt": "2026-12-13T01:27:36.034Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 520,
+    "preservedPreviousPosts": 521,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 521,
+    "thumbnailSuccess": 522,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 472,
-    "vehicleMatches": 445,
+    "manufacturerMatches": 473,
+    "vehicleMatches": 446,
     "detailMatches": 114,
-    "regionMatches": 404,
-    "neighborhoodMatches": 335,
-    "batteryMatches": 403,
+    "regionMatches": 405,
+    "neighborhoodMatches": 336,
+    "batteryMatches": 404,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,166 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 404,
-    "actualRegionMatches": 404,
-    "actualNeighborhoodMatches": 335,
+    "actualAreaMatches": 405,
+    "actualRegionMatches": 405,
+    "actualNeighborhoodMatches": 336,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224514170150",
+      "title": "용인 수지구 풍덕천동 2020년식 현대 팰리세이드 델코 AGM80 출장배터리교체 가격 및 비용 안내｜중고차 구입 후 배터리 상태 확인",
+      "url": "https://blog.naver.com/kang10107/224514170150",
+      "publishedAt": "2026-12-13",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224514170150.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTNfMTU0/MDAxNzk3MTIxMDM0OTA2.-JiPVZjQ-fs9DQEyA1Oj15opsYFeU9F_7Og-58Pi9kIg.fC6nxpfG0d8VIyMNZHl_7H0dA5ZP_5DVpTe_V1ZkdG0g.JPEG/image-image-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 보여드릴 차량은 경기 용인시 수지구 풍덕천동에서 작업한 2020년식 현대 팰리세이드입니다. 이번에는 델코 AGM80 제품으로 교체했으며, 출장 장착 비용은 19만원입니다. 중고차를 구입할 때 엔진이나 타이어 상태는 살펴보지만 정작 배터리를 언제 교체했는지는 모르고 차량을 인수하는 경우가 있습니다. 당장 시동이 잘 걸리니 그냥 타도 될 것 같고, 그렇다고 언제 방전될지 모르니 새것으로 바꿔야 하나 고민되실 텐데요. 이럴 때 어떤 부분부터 확인하면 좋은지 오늘 팰리세이드 교체 사.......",
+      "tags": [
+        "용인배터리",
+        "용인출장배터리",
+        "용인자동차배터리",
+        "풍덕천동배터리",
+        "수지구출장배터리",
+        "팰리세이드배터리",
+        "팰리세이드배터리가격",
+        "팰리세이드배터리교체비용",
+        "팰리세이드배터리출장",
+        "일등밧데리",
+        "출장배터리",
+        "자동차배터리",
+        "배터리교체",
+        "자동차배터리비용",
+        "출장배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "팰리세이드",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "팰리세이드",
+            "displayName": "팰리세이드",
+            "urlPath": "/car-battery/hyundai/palisade.html",
+            "matchedAlias": "팰리세이드",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "팰리세이드",
+            "displayName": "팰리세이드",
+            "urlPath": "/car-battery/hyundai/palisade.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "yongin-si",
+          "regionName": "용인시",
+          "neighborhoodName": "풍덕천동",
+          "label": "경기 용인시 풍덕천동",
+          "urlPath": "/area/gyeonggi/yongin-si/pungdeokcheon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "yongin-si",
+            "regionName": "용인시",
+            "label": "경기 용인시",
+            "urlPath": "/area/gyeonggi/yongin-si.html",
+            "matchedAlias": "용인"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "yongin-si",
+            "regionName": "용인시",
+            "name": "풍덕천동",
+            "legalName": "경기도 용인시 수지구 풍덕천동",
+            "label": "경기 용인시 풍덕천동",
+            "urlPath": "/area/gyeonggi/yongin-si/pungdeokcheon-dong.html",
+            "matchedAlias": "풍덕천동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/palisade.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/yongin-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/yongin-si/pungdeokcheon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "용인시 풍덕천동에서 팰리세이드 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224513242976",
       "title": "양천구 신월동 2019년식 제네시스 G90 델코 AGM105 출장배터리교체 가격 및 비용 안내｜전기용품 설치 후 배터리 방전이 잦아졌다면?",
