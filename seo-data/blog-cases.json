@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-13T01:27:36.034Z",
+  "syncedAt": "2026-12-14T01:17:35.851Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 521,
+    "preservedPreviousPosts": 522,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 522,
+    "thumbnailSuccess": 523,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 473,
-    "vehicleMatches": 446,
+    "manufacturerMatches": 474,
+    "vehicleMatches": 447,
     "detailMatches": 114,
-    "regionMatches": 405,
-    "neighborhoodMatches": 336,
-    "batteryMatches": 404,
+    "regionMatches": 406,
+    "neighborhoodMatches": 337,
+    "batteryMatches": 405,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,171 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 405,
-    "actualRegionMatches": 405,
-    "actualNeighborhoodMatches": 336,
+    "actualAreaMatches": 406,
+    "actualRegionMatches": 406,
+    "actualNeighborhoodMatches": 337,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224515194572",
+      "title": "인천 연수구 연수동 2019년식 포드 몬데오 2.0 디젤 델코 AGM70 출장배터리교체 가격 및 비용 안내｜배터리 교체 시기가 기억나지 않을 때",
+      "url": "https://blog.naver.com/kang10107/224515194572",
+      "publishedAt": "2026-12-14",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224515194572.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTRfNzUg/MDAxNzk3MjA3MTYzMDI1.XB21_RZ2kE18rsGzQiqhgQkXmfwYGf2kyF-_2ZGc7UIg.sn04BsEy2_s6PNOFvYEEGbKVcZjv0KLbPP4gj9bRJZMg.JPEG/image-2-0-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 이번 출장 작업 차량은 2019년식 포드 몬데오 2.0 디젤입니다. 인천 연수구 연수동에서 델코 AGM70으로 교체했으며, 배터리 등록 작업까지 포함해 17만원에 진행한 작업입니다. 자동차를 몇 년씩 운행하다 보면 배터리를 언제 교체했는지 정확하게 기억나지 않을 때가 있습니다. 엔진오일처럼 교체 주기를 따로 기록해 두지 않았다면 더욱 그렇죠. 그렇다고 배터리 교체 날짜를 기억하지 못한다고 해서 관리가 어려운 것은 아닙니다. 지금 장착된 배터리가 어느 정도의 성능을 가지고 있는지 확인.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리교체",
+        "인천자동차배터리",
+        "연수구배터리",
+        "연수구출장배터리",
+        "연수동배터리",
+        "연수동출장배터리",
+        "포드배터리",
+        "포드몬데오배터리",
+        "포드몬데오배터리가격",
+        "몬데오배터리교체",
+        "몬데오배터리교체가격",
+        "델코agm70",
+        "agm70가격",
+        "일등밧데리",
+        "자동차배터리",
+        "출장배터리교체",
+        "자동차배터리가격",
+        "출장배터리가격",
+        "배터리교체가격",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "포드",
+        "manufacturers": [
+          {
+            "id": "ford",
+            "name": "포드"
+          }
+        ],
+        "vehicle": "포드 몬데오",
+        "vehicles": [
+          {
+            "manufacturerId": "ford",
+            "manufacturerName": "포드",
+            "vehicleName": "몬데오",
+            "displayName": "포드 몬데오",
+            "urlPath": "/car-battery/ford/mondeo.html",
+            "matchedAlias": "포드 몬데오",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "ford",
+            "manufacturerName": "포드",
+            "vehicleName": "몬데오",
+            "displayName": "포드 몬데오",
+            "urlPath": "/car-battery/ford/mondeo.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "yeonsu-gu",
+          "regionName": "연수구",
+          "neighborhoodName": "연수동",
+          "label": "인천 연수구 연수동",
+          "urlPath": "/area/incheon/yeonsu-gu/yeonsu-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "yeonsu-gu",
+            "regionName": "연수구",
+            "label": "인천 연수구",
+            "urlPath": "/area/incheon/yeonsu-gu.html",
+            "matchedAlias": "연수구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "yeonsu-gu",
+            "regionName": "연수구",
+            "name": "연수동",
+            "legalName": "인천광역시 연수구 연수동",
+            "label": "인천 연수구 연수동",
+            "urlPath": "/area/incheon/yeonsu-gu/yeonsu-dong.html",
+            "matchedAlias": "연수동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/ford/mondeo.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/ford.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/yeonsu-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/yeonsu-gu/yeonsu-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "연수구 연수동에서 포드 몬데오 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224514170150",
       "title": "용인 수지구 풍덕천동 2020년식 현대 팰리세이드 델코 AGM80 출장배터리교체 가격 및 비용 안내｜중고차 구입 후 배터리 상태 확인",
