@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-14T17:53:59.826Z",
+  "syncedAt": "2026-12-15T06:57:55.976Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 1,
-    "preservedPreviousPosts": 523,
-    "duplicateRemoved": 49,
-    "thumbnailSuccess": 524,
+    "newPosts": 2,
+    "preservedPreviousPosts": 524,
+    "duplicateRemoved": 48,
+    "thumbnailSuccess": 526,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 475,
-    "vehicleMatches": 448,
+    "manufacturerMatches": 477,
+    "vehicleMatches": 450,
     "detailMatches": 114,
-    "regionMatches": 407,
-    "neighborhoodMatches": 338,
-    "batteryMatches": 406,
+    "regionMatches": 409,
+    "neighborhoodMatches": 340,
+    "batteryMatches": 408,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,327 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 407,
-    "actualRegionMatches": 407,
-    "actualNeighborhoodMatches": 338,
+    "actualAreaMatches": 409,
+    "actualRegionMatches": 409,
+    "actualNeighborhoodMatches": 340,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224516663506",
+      "title": "인천 서해구(연희동) 2021년식 기아 K8 2.5 가솔린 델코 AGM70 출장배터리교체 가격 및 비용 안내｜가족이 탈 자동차 배터리, 충전할까요? 교체할까요?",
+      "url": "https://blog.naver.com/kang10107/224516663506",
+      "publishedAt": "2026-12-15",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224516663506.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMjM3/MDAxNzk3Mjk1NzA0NDg1.JoaDJB4ZjR0DHgwy-jvODTkPTuujr5hcXj4VrMn0yFQg.7OJcrByXMnADfCBlusIuc0GWcT6dq6OSakVE8fgo0Z0g.JPEG/image-k8-2-5-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 내가 운전할 때는 별다른 불편함 없이 잘 타고 다녔던 자동차라도 가족이 운전하게 된다면 이것저것 신경 쓰이는 부분이 생기기 마련입니다. 특히 자동차 배터리는 갑작스럽게 시동이 걸리지 않으면 당장 차량을 이용하기 어려워지기 때문에 미리 교체해 주는 것이 좋을지 고민하실 수 있는데요. 아직 사용할 수 있는 배터리를 교체하자니 비용이 아깝고, 그대로 사용하자니 혹시라도 방전될까 걱정되실 겁니다. 이럴 때는 배터리 검사 결과를 살펴보시면 결정하는 데 도움이 됩니다. 오늘은 인천.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "서해구배터리",
+        "서해구출장배터리",
+        "연희동배터리",
+        "연희동출장배터리",
+        "기아k8배터리",
+        "k8배터리",
+        "k8배터리가격",
+        "k8배터리교체",
+        "k8배터리교체비용",
+        "델코agm70",
+        "agm70가격",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "출장배터리가격",
+        "자동차배터리가격",
+        "배터리교체비용",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K8",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "matchedAlias": "K8",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "seohae-gu",
+          "regionName": "서해구",
+          "neighborhoodName": "연희동",
+          "label": "인천 서해구 연희동",
+          "urlPath": "/area/incheon/seohae-gu/yeonhui-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "seohae-gu",
+            "regionName": "서해구",
+            "label": "인천 서해구",
+            "urlPath": "/area/incheon/seohae-gu.html",
+            "matchedAlias": "서해구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "seohae-gu",
+            "regionName": "서해구",
+            "name": "연희동",
+            "legalName": "인천광역시 서해구 연희동",
+            "label": "인천 서해구 연희동",
+            "urlPath": "/area/incheon/seohae-gu/yeonhui-dong.html",
+            "matchedAlias": "연희동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k8.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/seohae-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/seohae-gu/yeonhui-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "서해구 연희동에서 K8 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224516654560",
+      "title": "성남 중원구(성남동) 2023년식 벤츠 GLA250 바르타 AGM80 출장배터리교체 가격 및 비용 안내｜오래 전시된 중고차 배터리",
+      "url": "https://blog.naver.com/kang10107/224516654560",
+      "publishedAt": "2026-12-15",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224516654560.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfOTMg/MDAxNzk3Mjk1Mjk2Njc4.NhupP7dXNzTm4OaaujtqCQAAKeImoB3ubAMPtCfosKMg.yW6CPKo0fzX8JIy_h_X3_35RP0hpVlRUiy8tug3kF6Ug.JPEG/image-gla250-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 오늘 소개해 드릴 차량은 경기도 성남시 중원구 성남동의 2023년식 벤츠 GLA250입니다. 중고차를 구입하고 나면 엔진오일이나 타이어 상태는 비교적 잘 챙기시는데요. 배터리는 시동만 잘 걸리면 당장 신경 쓰지 않는 분들도 계십니다. 특히 매매단지에서 오랫동안 전시됐던 차량이라면 기존 배터리를 충전해서 사용할 수 있는지, 아니면 새 제품으로 교체해야 하는지 궁금하실 수 있습니다. 오늘은 이러한 상황에서 어떤 기준으로 배터리 상태를 판단하면 좋을지 함께 알아보겠습니다. 벤츠.......",
+      "tags": [
+        "성남배터리",
+        "성남자동차배터리",
+        "성남출장배터리",
+        "성남동배터리",
+        "벤츠배터리",
+        "벤츠gla배터리",
+        "벤츠gla배터리가격",
+        "벤츠gla배터리교체비용",
+        "gla배터리가격",
+        "바르타배터리",
+        "바르타agm80",
+        "바르타agm80배터리",
+        "바르타agm80출장",
+        "바르타agm80교체",
+        "일등밧데리",
+        "출장배터리",
+        "자동차배터리",
+        "배터리교체",
+        "자동차배터리교체"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "벤츠",
+        "manufacturers": [
+          {
+            "id": "benz",
+            "name": "벤츠"
+          }
+        ],
+        "vehicle": "벤츠 GLA-클래스",
+        "vehicles": [
+          {
+            "manufacturerId": "benz",
+            "manufacturerName": "벤츠",
+            "vehicleName": "GLA-클래스",
+            "displayName": "벤츠 GLA-클래스",
+            "urlPath": "/car-battery/benz/gla-class.html",
+            "matchedAlias": "벤츠GLA",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "benz",
+            "manufacturerName": "벤츠",
+            "vehicleName": "GLA-클래스",
+            "displayName": "벤츠 GLA-클래스",
+            "urlPath": "/car-battery/benz/gla-class.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "seongnam-si",
+          "regionName": "성남시",
+          "neighborhoodName": "성남동",
+          "label": "경기 성남시 성남동",
+          "urlPath": "/area/gyeonggi/seongnam-si/seongnam-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "seongnam-si",
+            "regionName": "성남시",
+            "label": "경기 성남시",
+            "urlPath": "/area/gyeonggi/seongnam-si.html",
+            "matchedAlias": "성남"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "seongnam-si",
+            "regionName": "성남시",
+            "name": "성남동",
+            "legalName": "경기도 성남시 중원구 성남동",
+            "label": "경기 성남시 성남동",
+            "urlPath": "/area/gyeonggi/seongnam-si/seongnam-dong.html",
+            "matchedAlias": "성남동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/benz/gla-class.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/benz.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/seongnam-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/seongnam-si/seongnam-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "성남시 성남동에서 벤츠 GLA-클래스 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224515208849",
       "title": "강서구 등촌동 2021년식 쉐보레 트레일블레이저 델코 AGM70 출장배터리교체 가격 및 비용 안내｜주행거리가 적은 중고차의 배터리 상태는 어떨까요?",
