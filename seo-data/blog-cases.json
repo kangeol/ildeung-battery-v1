@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-16T04:30:20.649Z",
+  "syncedAt": "2026-12-16T13:41:10.633Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -479,17 +479,17 @@
   },
   "stats": {
     "fetchedPosts": 50,
-    "newPosts": 2,
-    "preservedPreviousPosts": 526,
-    "duplicateRemoved": 48,
-    "thumbnailSuccess": 528,
+    "newPosts": 1,
+    "preservedPreviousPosts": 528,
+    "duplicateRemoved": 49,
+    "thumbnailSuccess": 529,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 479,
-    "vehicleMatches": 452,
+    "manufacturerMatches": 480,
+    "vehicleMatches": 453,
     "detailMatches": 115,
-    "regionMatches": 411,
-    "neighborhoodMatches": 342,
-    "batteryMatches": 410,
+    "regionMatches": 412,
+    "neighborhoodMatches": 343,
+    "batteryMatches": 411,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,167 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 411,
-    "actualRegionMatches": 411,
-    "actualNeighborhoodMatches": 342,
+    "actualAreaMatches": 412,
+    "actualRegionMatches": 412,
+    "actualNeighborhoodMatches": 343,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224518497705",
+      "title": "금천구(독산동) 2023년식 현대 스타리아 델코 AGM80R 출장배터리교체 가격 및 비용 안내｜중고차 판매 전 시동이 느리면 배터리를 바꿔야 할까요?",
+      "url": "https://blog.naver.com/kang10107/224518497705",
+      "publishedAt": "2026-12-16",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224518497705.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMjE1/MDAxNzk3MzgyOTA4MzYz.cjtlexXLDK5HG9KnDUI3t3bk4qlV3uMPHJZ0aQ896cAg.2P3Mzy300NKGstqMR9JQ75-cdjzCONVj867jCj4YCBYg.JPEG/image-image-agm80r-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 차를 곧 팔 예정인데 요즘 들어 시동 걸리는 소리가 영 시원찮다면 조금 난감하시죠. 새 배터리를 사자니 앞으로 운전할 날이 얼마 안 남았고, 그냥 두자니 차를 넘기는 날 아침에 시동이 안 걸릴까 걱정되실 텐데요. 이럴 때는 우선 시동을 거는 동안 어떤 소리가 났는지 떠올려 보세요. 평소보다 힘없이 돌아갔는지, 돌아가는 소리는 비슷한데 엔진이 뒤늦게 걸렸는지에 따라 점검할 곳이 달라질 수 있습니다. 오늘 소개할 서울 금천구 독산동의 2023년식 현대 스타리아는 델코 AGM80R 기준 출.......",
+      "tags": [
+        "금천구배터리",
+        "금천구출장배터리",
+        "금천구자동차배터리",
+        "스타리아배터리",
+        "스타리아배터리가격",
+        "스타리아배터리교체",
+        "스타리아배터리교체비용",
+        "스타리아배터리비용",
+        "자동차배터리교체",
+        "출장배터리교체",
+        "자동차배터리가격",
+        "델코agm80r",
+        "agm80r",
+        "agm80r가격",
+        "델코agn80r가격",
+        "일등밧데리",
+        "출장배터리가격"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "스타리아",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "스타리아",
+            "displayName": "스타리아",
+            "urlPath": "/car-battery/hyundai/staria.html",
+            "matchedAlias": "스타리아",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "스타리아",
+            "displayName": "스타리아",
+            "urlPath": "/car-battery/hyundai/staria.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "geumcheon-gu",
+          "regionName": "금천구",
+          "neighborhoodName": "독산동",
+          "label": "서울 금천구 독산동",
+          "urlPath": "/area/seoul/geumcheon-gu/doksan-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "geumcheon-gu",
+            "regionName": "금천구",
+            "label": "서울 금천구",
+            "urlPath": "/area/seoul/geumcheon-gu.html",
+            "matchedAlias": "금천구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "geumcheon-gu",
+            "regionName": "금천구",
+            "name": "독산동",
+            "legalName": "서울특별시 금천구 독산동",
+            "label": "서울 금천구 독산동",
+            "urlPath": "/area/seoul/geumcheon-gu/doksan-dong.html",
+            "matchedAlias": "독산동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/staria.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/geumcheon-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/geumcheon-gu/doksan-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "금천구 독산동에서 스타리아 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224518486374",
       "title": "인천 부평구(청천동) 2023년식 현대 아이오닉6 델코 AGM60 출장배터리교체 가격 및 비용 안내｜오래 쓴 12V 배터리, 시동 반응이 달라졌다면?",
