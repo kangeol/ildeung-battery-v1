@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-15T06:57:55.976Z",
+  "syncedAt": "2026-12-16T04:30:20.649Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 2,
-    "preservedPreviousPosts": 524,
+    "preservedPreviousPosts": 526,
     "duplicateRemoved": 48,
-    "thumbnailSuccess": 526,
+    "thumbnailSuccess": 528,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 477,
-    "vehicleMatches": 450,
-    "detailMatches": 114,
-    "regionMatches": 409,
-    "neighborhoodMatches": 340,
-    "batteryMatches": 408,
+    "manufacturerMatches": 479,
+    "vehicleMatches": 452,
+    "detailMatches": 115,
+    "regionMatches": 411,
+    "neighborhoodMatches": 342,
+    "batteryMatches": 410,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,342 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 409,
-    "actualRegionMatches": 409,
-    "actualNeighborhoodMatches": 340,
+    "actualAreaMatches": 411,
+    "actualRegionMatches": 411,
+    "actualNeighborhoodMatches": 342,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224518486374",
+      "title": "인천 부평구(청천동) 2023년식 현대 아이오닉6 델코 AGM60 출장배터리교체 가격 및 비용 안내｜오래 쓴 12V 배터리, 시동 반응이 달라졌다면?",
+      "url": "https://blog.naver.com/kang10107/224518486374",
+      "publishedAt": "2026-12-16",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224518486374.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMjU1/MDAxNzk3MzgyNDYzNTY2.1YK4yw_Uhm1DGi4lIQyRT3Hk8DsW1_0-lX2_PkJEeMUg.FO9yHKtttOiSBZray0lsfn5z61BTCw_2U-EY1vFNCcIg.JPEG/image-6-agm60-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 전기차 시동이 예전 같지 않다는 느낌이 드셨다면 어느 순간에 차이가 있었을까요? 시동 버튼을 눌렀는데 계기판이 평소처럼 켜지지 않았을 수도 있고, 계기판은 켜졌는데 출발 준비가 됐다는 READY 표시가 보이지 않았을 수도 있습니다. 둘 다 운전석에서는 시동이 잘 안 걸린다고 느낄 만한 상황이죠. 그런데 점검을 맡길 때는 이 둘을 구분해서 말씀해 주시면 도움이 됩니다. 오늘은 인천 부평구 청천동의 2023년식 현대 아이오닉6를 예로 들어, 오래 쓴 보조배터리를 점검할 때 알아두면 좋은.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "부평구배터리",
+        "부평구배터리가격",
+        "부평구자동차배터리",
+        "아이오닉6배터리",
+        "아이오닉6배터리가격",
+        "아이오닉6자동차배터리가격",
+        "아이오닉6배터리비용",
+        "델코agm60",
+        "델코agm60가격",
+        "델코agm60교체비용",
+        "agm60교체비용",
+        "agm60가격",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리가격",
+        "배터리교체비용",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "아이오닉6",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "아이오닉6",
+            "displayName": "아이오닉6",
+            "urlPath": "/car-battery/hyundai/ioniq6.html",
+            "matchedAlias": "아이오닉6",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "아이오닉6",
+            "displayName": "아이오닉6",
+            "urlPath": "/car-battery/hyundai/ioniq6.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "bupyeong-gu",
+          "regionName": "부평구",
+          "neighborhoodName": "청천동",
+          "label": "인천 부평구 청천동",
+          "urlPath": "/area/incheon/bupyeong-gu/cheongcheon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "bupyeong-gu",
+            "regionName": "부평구",
+            "label": "인천 부평구",
+            "urlPath": "/area/incheon/bupyeong-gu.html",
+            "matchedAlias": "부평구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "bupyeong-gu",
+            "regionName": "부평구",
+            "name": "청천동",
+            "legalName": "인천광역시 부평구 청천동",
+            "label": "인천 부평구 청천동",
+            "urlPath": "/area/incheon/bupyeong-gu/cheongcheon-dong.html",
+            "matchedAlias": "청천동"
+          }
+        ],
+        "batteryModels": [
+          "AGM60"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/ioniq6.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/bupyeong-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/bupyeong-gu/cheongcheon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm60.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "부평구 청천동에서 아이오닉6 AGM60 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
+    {
+      "id": "224518472043",
+      "title": "서울 구로구(구로동) 2021년식 현대 투싼NX4 델코 AGM70 출장배터리교체 가격 및 비용 안내｜출고 후 첫 배터리 교체, 무엇부터 확인해야 할까요?",
+      "url": "https://blog.naver.com/kang10107/224518472043",
+      "publishedAt": "2026-12-16",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224518472043.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMjQ2/MDAxNzk3MzgxODg5NDAy.J8rO1D1AFRZgTXQY_iq-SGxvNfurzNjxcQL7yW_9Snwg.eA_zmY5pTHZi2lUVXoYnp2kIqCqGM15RIZ5t03uWj8wg.JPEG/image-nx4-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 자동차를 구입하고 처음 배터리를 교체하려고 검색해 보시면 생각보다 종류가 많아서 어떤 제품을 선택해야 할지 고민되실 겁니다. 델코, 로케트, 바르타 등 제조사도 다양하고 AGM이라는 생소한 용어에 70, 80과 같은 숫자까지 붙어 있으니 더욱 헷갈리실 수 있는데요. 출고 당시 장착되어 있던 배터리와 똑같은 제품을 구입해야 하는지, 다른 제조사의 제품으로 교체해도 되는지 궁금하실 수 있습니다. 오늘은 서울 구로구 구로동의 2021년식 현대 투싼NX4 배터리교체 정보를 소개하면서 처음 교.......",
+      "tags": [
+        "서울배터리",
+        "서울출장배터리",
+        "서울자동차배터리",
+        "구로구배터리",
+        "구로구자동차배터리",
+        "구로구출장배터리",
+        "구로동배터리",
+        "구로동출장배터리",
+        "투싼nx4배터리",
+        "투싼배터리",
+        "투싼배터리가격",
+        "투싼배터리교체비용",
+        "투싼nx4배터리가격",
+        "투싼nx4배터리교체비용",
+        "델코agm70",
+        "델코agm70가격",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체비용",
+        "배터리가격",
+        "자동차배터리가격"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "투싼",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayName": "투싼",
+            "urlPath": "/car-battery/hyundai/tucson.html",
+            "matchedAlias": "투싼",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayVehicleName": "투싼",
+            "label": "NX4",
+            "slug": "nx4",
+            "urlPath": "/car-battery/hyundai/tucson/nx4.html",
+            "vehicleUrlPath": "/car-battery/hyundai/tucson.html",
+            "matchedAlias": "NX4"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "투싼",
+            "displayName": "투싼",
+            "urlPath": "/car-battery/hyundai/tucson.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "guro-gu",
+          "regionName": "구로구",
+          "neighborhoodName": "구로동",
+          "label": "서울 구로구 구로동",
+          "urlPath": "/area/seoul/guro-gu/guro-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "guro-gu",
+            "regionName": "구로구",
+            "label": "서울 구로구",
+            "urlPath": "/area/seoul/guro-gu.html",
+            "matchedAlias": "구로구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "guro-gu",
+            "regionName": "구로구",
+            "name": "구로동",
+            "legalName": "서울특별시 구로구 구로동",
+            "label": "서울 구로구 구로동",
+            "urlPath": "/area/seoul/guro-gu/guro-dong.html",
+            "matchedAlias": "구로동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/tucson.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/tucson/nx4.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/guro-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/guro-gu/guro-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "구로구 구로동에서 투싼 NX4 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224516663506",
       "title": "인천 서해구(연희동) 2021년식 기아 K8 2.5 가솔린 델코 AGM70 출장배터리교체 가격 및 비용 안내｜가족이 탈 자동차 배터리, 충전할까요? 교체할까요?",
