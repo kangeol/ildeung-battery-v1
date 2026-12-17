@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-16T13:41:10.633Z",
+  "syncedAt": "2026-12-17T08:45:56.220Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 528,
+    "preservedPreviousPosts": 529,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 529,
+    "thumbnailSuccess": 530,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 480,
-    "vehicleMatches": 453,
-    "detailMatches": 115,
-    "regionMatches": 412,
-    "neighborhoodMatches": 343,
-    "batteryMatches": 411,
+    "manufacturerMatches": 481,
+    "vehicleMatches": 454,
+    "detailMatches": 116,
+    "regionMatches": 413,
+    "neighborhoodMatches": 344,
+    "batteryMatches": 412,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,177 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 412,
-    "actualRegionMatches": 412,
-    "actualNeighborhoodMatches": 343,
+    "actualAreaMatches": 413,
+    "actualRegionMatches": 413,
+    "actualNeighborhoodMatches": 344,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224519826362",
+      "title": "안산 단원구(고잔동) 2022년식 현대 쏘나타 DN8 델코 AGM70 실버 출장배터리교체 가격 및 비용 안내｜가족에게 받은 차, 매일 짧게 타도 충전이 잘될까요?",
+      "url": "https://blog.naver.com/kang10107/224519826362",
+      "publishedAt": "2026-12-17",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224519826362.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjEg/MDAxNzk3NDY2NDQ3Nzgw.vFbU3p_n3cJNSpFhg2kY15H07NpSAoG4jJGIatORpfAg.BR8FTv-xqPHl9WUjotra-QXehMngbuKrjmgkgDcVdBYg.JPEG/image-dn8-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 가족이 타던 차를 넘겨받으면서 배터리를 언제 교체했는지 물어보셨다면 한 가지 더 여쭤보세요. “전에 이 차로 출근할 때는 편도 얼마나 걸렸어요?” 배터리 얘기를 하다가 출근길에 걸리는 시간은 왜 물어보나 싶으시죠? 예전에는 직장까지 제법 오래 달리던 차를 지금은 집 근처에 잠깐씩 다녀오는 용도로 쓴다고 가정해 볼게요. 두 사람 모두 매일 차를 타더라도 시동을 걸고 나서 배터리에 전기를 채울 수 있는 시간은 꽤 달라집니다. 오늘은 경기 안산시 단원구 고잔동의 2022년식 현대 쏘.......",
+      "tags": [
+        "안산배터리",
+        "안산출장배터리",
+        "안산자동차배터리",
+        "쏘나타dn8배터리",
+        "agm70",
+        "델코agm70가격",
+        "델코agm70교체비용",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체",
+        "일등밧데리",
+        "델코agm70",
+        "단원구배터리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "현대",
+        "manufacturers": [
+          {
+            "id": "hyundai",
+            "name": "현대"
+          }
+        ],
+        "vehicle": "쏘나타",
+        "vehicles": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayName": "쏘나타",
+            "urlPath": "/car-battery/hyundai/sonata.html",
+            "matchedAlias": "쏘나타",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayVehicleName": "쏘나타",
+            "label": "DN8",
+            "slug": "dn8",
+            "urlPath": "/car-battery/hyundai/sonata/dn8.html",
+            "vehicleUrlPath": "/car-battery/hyundai/sonata.html",
+            "matchedAlias": "DN8"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "hyundai",
+            "manufacturerName": "현대",
+            "vehicleName": "쏘나타",
+            "displayName": "쏘나타",
+            "urlPath": "/car-battery/hyundai/sonata.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "ansan-si",
+          "regionName": "안산시",
+          "neighborhoodName": "고잔동",
+          "label": "경기 안산시 고잔동",
+          "urlPath": "/area/gyeonggi/ansan-si/gojan-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "ansan-si",
+            "regionName": "안산시",
+            "label": "경기 안산시",
+            "urlPath": "/area/gyeonggi/ansan-si.html",
+            "matchedAlias": "안산"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "ansan-si",
+            "regionName": "안산시",
+            "name": "고잔동",
+            "legalName": "경기도 안산시 단원구 고잔동",
+            "label": "경기 안산시 고잔동",
+            "urlPath": "/area/gyeonggi/ansan-si/gojan-dong.html",
+            "matchedAlias": "고잔동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/hyundai/sonata.html"
+          ],
+          "details": [
+            "/car-battery/hyundai/sonata/dn8.html"
+          ],
+          "manufacturers": [
+            "/car-battery/hyundai.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/ansan-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/ansan-si/gojan-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "안산시 고잔동에서 쏘나타 DN8 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224518497705",
       "title": "금천구(독산동) 2023년식 현대 스타리아 델코 AGM80R 출장배터리교체 가격 및 비용 안내｜중고차 판매 전 시동이 느리면 배터리를 바꿔야 할까요?",
