@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-18T08:40:35.958Z",
+  "syncedAt": "2026-12-20T08:39:31.576Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 530,
+    "preservedPreviousPosts": 531,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 531,
+    "thumbnailSuccess": 532,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 482,
-    "vehicleMatches": 455,
+    "manufacturerMatches": 483,
+    "vehicleMatches": 456,
     "detailMatches": 117,
-    "regionMatches": 414,
-    "neighborhoodMatches": 345,
-    "batteryMatches": 413,
+    "regionMatches": 415,
+    "neighborhoodMatches": 346,
+    "batteryMatches": 414,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,164 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 414,
-    "actualRegionMatches": 414,
-    "actualNeighborhoodMatches": 345,
+    "actualAreaMatches": 415,
+    "actualRegionMatches": 415,
+    "actualNeighborhoodMatches": 346,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224523589335",
+      "title": "서울 영등포구(영등포동) 2018년식 기아 K5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜쓰던 배터리와 브랜드가 달라도 괜찮을까요?",
+      "url": "https://blog.naver.com/kang10107/224523589335",
+      "publishedAt": "2026-12-20",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224523589335.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMTEx/MDAxNzk3NzI1OTkzMDk3.gCVgLbTYA065Ca4Ava1xphgLMSTCdv3Ahd7M1mQsvmIg.MTLyHylcTwitYdnywc9FJW2u8Fkh8Z2uZzTzTzGWzIQg.JPEG/image-k5-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 배터리 교체를 앞두고 지금 쓰는 제품과 다른 브랜드를 추천받으면 어떤 생각이 드세요? 그동안 별 탈 없이 쓰셨다면 같은 회사 제품을 찾아야 마음이 놓이실 수도 있죠. 기존 제품과 상표가 달라도 시동이나 충전에 문제가 없을지 궁금하실 텐데요. 기아에서 해당 차량에 요구하는 배터리 종류와 성능, 장착 규격을 충족한다면 다른 브랜드 제품도 선택할 수 있습니다. 반대로 그동안 써 온 브랜드 안에서도 내 차에 맞는 모델은 따로 골라야 합니다. 오늘 소개해 드릴 서울 영등포구 영등포동의.......",
+      "tags": [
+        "서울배터리",
+        "서울자동차배터리",
+        "서울출장배터리",
+        "영등포구배터리",
+        "영등포구자동차배터리",
+        "영등포구출장배터리",
+        "k5배터리",
+        "델코agm70",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교비용",
+        "k5배터리가격",
+        "k5배터리교체비용",
+        "k5배터리비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K5",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "matchedAlias": "K5",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K5",
+            "displayName": "K5",
+            "urlPath": "/car-battery/kia/k5.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "yeongdeungpo-gu",
+          "regionName": "영등포구",
+          "neighborhoodName": "영등포동",
+          "label": "서울 영등포구 영등포동",
+          "urlPath": "/area/seoul/yeongdeungpo-gu/yeongdeungpo-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "yeongdeungpo-gu",
+            "regionName": "영등포구",
+            "label": "서울 영등포구",
+            "urlPath": "/area/seoul/yeongdeungpo-gu.html",
+            "matchedAlias": "영등포구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "yeongdeungpo-gu",
+            "regionName": "영등포구",
+            "name": "영등포동",
+            "legalName": "서울특별시 영등포구 영등포동",
+            "label": "서울 영등포구 영등포동",
+            "urlPath": "/area/seoul/yeongdeungpo-gu/yeongdeungpo-dong.html",
+            "matchedAlias": "영등포동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k5.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/yeongdeungpo-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/yeongdeungpo-gu/yeongdeungpo-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "영등포구 영등포동에서 K5 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224521253126",
       "title": "인천 미추홀구(학익동) 2018년식 현대 그랜저 IG 델코 AGM80 출장배터리교체 가격 및 비용 안내｜같은 80이라는데 견적은 왜 다를까요?",
