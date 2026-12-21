@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-20T08:39:31.576Z",
+  "syncedAt": "2026-12-21T09:29:11.825Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 531,
+    "preservedPreviousPosts": 532,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 532,
+    "thumbnailSuccess": 533,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 483,
-    "vehicleMatches": 456,
-    "detailMatches": 117,
-    "regionMatches": 415,
-    "neighborhoodMatches": 346,
-    "batteryMatches": 414,
+    "manufacturerMatches": 484,
+    "vehicleMatches": 457,
+    "detailMatches": 118,
+    "regionMatches": 416,
+    "neighborhoodMatches": 347,
+    "batteryMatches": 415,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,197 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 415,
-    "actualRegionMatches": 415,
-    "actualNeighborhoodMatches": 346,
+    "actualAreaMatches": 416,
+    "actualRegionMatches": 416,
+    "actualNeighborhoodMatches": 347,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224524685649",
+      "title": "안양 동안구(관양동) 2024년식 뷰티풀코란도 델코 AGM70 출장배터리교체 가격 및 비용 안내｜코란도라고만 말씀드려도 될까요?",
+      "url": "https://blog.naver.com/kang10107/224524685649",
+      "publishedAt": "2026-12-21",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224524685649.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTUy/MDAxNzk3ODEzNjk3NzIx.dyDOx6vmXpayy21nmJ8A0AEgTvN9ZQ53ZumrSzXlhuEg.m4zwReI2w_qtltcXGuqmYlWjDiWvA1uOuMczTXxmiTgg.JPEG/image-image-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 차는 지하주차장에 있고 지금은 집에 계신데, 배터리 가격을 물어보려면 다시 내려가서 보닛부터 열어야 할까요? 차 이름만으로도 상담을 시작할 수 있습니다. 배터리에 적힌 영어와 숫자를 미리 알아오실 필요는 없어요. 다만 출장기사가 어떤 배터리를 준비해 가면 될지 정할 때는 차량 정보를 조금 더 여쭤봅니다. 같은 코란도라는 이름으로 검색해도 코란도 C, 코란도 스포츠, 뷰티풀코란도처럼 여러 모델이 나오거든요. 오늘 안내해 드릴 차량은 경기 안양시 동안구 관양동의 2024년식 뷰티.......",
+      "tags": [
+        "안양배터리",
+        "안양출장배터리",
+        "안양자동차배터리",
+        "동안구배터리",
+        "관양동배터리",
+        "관양동출장배터리",
+        "뷰티풀코란도배터리",
+        "코란도배터리",
+        "뷰티풀코란도배터리가격",
+        "코란도배터리가격",
+        "코란도배터리교체",
+        "배터리교체비용",
+        "델코agm70",
+        "agm70가격",
+        "델코agm70교체",
+        "agm70가격출장",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체가격",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "KG모빌리티",
+        "manufacturers": [
+          {
+            "id": "kgm",
+            "name": "KG모빌리티",
+            "inferredFromVehicle": true
+          }
+        ],
+        "vehicle": "코란도",
+        "vehicles": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "코란도",
+            "displayName": "코란도",
+            "urlPath": "/car-battery/kgm/korando.html",
+            "matchedAlias": "코란도",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "코란도",
+            "displayVehicleName": "코란도",
+            "label": "코란도 스포츠",
+            "slug": "korando-sport",
+            "urlPath": "/car-battery/kgm/korando/korando-sport.html",
+            "vehicleUrlPath": "/car-battery/kgm/korando.html",
+            "matchedAlias": "코란도 스포츠"
+          },
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "코란도",
+            "displayVehicleName": "코란도",
+            "label": "뷰티풀 코란도",
+            "slug": "korando",
+            "urlPath": "/car-battery/kgm/korando/korando.html",
+            "vehicleUrlPath": "/car-battery/kgm/korando.html",
+            "matchedAlias": "뷰티풀 코란도"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "코란도",
+            "displayName": "코란도",
+            "urlPath": "/car-battery/kgm/korando.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "gyeonggi",
+          "areaName": "경기",
+          "regionId": "anyang-si",
+          "regionName": "안양시",
+          "neighborhoodName": "관양동",
+          "label": "경기 안양시 관양동",
+          "urlPath": "/area/gyeonggi/anyang-si/gwanyang-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "label": "경기",
+            "urlPath": "/area/gyeonggi/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "anyang-si",
+            "regionName": "안양시",
+            "label": "경기 안양시",
+            "urlPath": "/area/gyeonggi/anyang-si.html",
+            "matchedAlias": "안양"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "gyeonggi",
+            "areaName": "경기",
+            "regionId": "anyang-si",
+            "regionName": "안양시",
+            "name": "관양동",
+            "legalName": "경기도 안양시 동안구 관양동",
+            "label": "경기 안양시 관양동",
+            "urlPath": "/area/gyeonggi/anyang-si/gwanyang-dong.html",
+            "matchedAlias": "관양동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kgm/korando.html"
+          ],
+          "details": [
+            "/car-battery/kgm/korando/korando-sport.html",
+            "/car-battery/kgm/korando/korando.html"
+          ],
+          "manufacturers": [
+            "/car-battery/kgm.html"
+          ],
+          "areas": [
+            "/area/gyeonggi/"
+          ],
+          "regions": [
+            "/area/gyeonggi/anyang-si.html"
+          ],
+          "neighborhoods": [
+            "/area/gyeonggi/anyang-si/gwanyang-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "안양시 관양동에서 코란도 코란도 스포츠 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 2,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224523589335",
       "title": "서울 영등포구(영등포동) 2018년식 기아 K5 델코 AGM70 출장배터리교체 가격 및 비용 안내｜쓰던 배터리와 브랜드가 달라도 괜찮을까요?",
