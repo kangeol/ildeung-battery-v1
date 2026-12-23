@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-21T09:29:11.825Z",
+  "syncedAt": "2026-12-23T09:00:03.724Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 532,
+    "preservedPreviousPosts": 533,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 533,
+    "thumbnailSuccess": 534,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 484,
-    "vehicleMatches": 457,
-    "detailMatches": 118,
-    "regionMatches": 416,
-    "neighborhoodMatches": 347,
-    "batteryMatches": 415,
+    "manufacturerMatches": 485,
+    "vehicleMatches": 458,
+    "detailMatches": 119,
+    "regionMatches": 417,
+    "neighborhoodMatches": 348,
+    "batteryMatches": 416,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,183 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 416,
-    "actualRegionMatches": 416,
-    "actualNeighborhoodMatches": 347,
+    "actualAreaMatches": 417,
+    "actualRegionMatches": 417,
+    "actualNeighborhoodMatches": 348,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224527544128",
+      "title": "인천 남동구(논현동) 2023년식 더 뉴 티볼리 에어 델코 AGM70 출장배터리교체 가격 및 비용 안내｜같은 차인데 교체비가 왜 다를까요?",
+      "url": "https://blog.naver.com/kang10107/224527544128",
+      "publishedAt": "2026-12-23",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224527544128.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjNfNTAg/MDAxNzk3OTg2NzA0NDU0.4btbFQYG_umJHqCEwdtj4lZ976bP0JAvrkaZYYm5t8Yg.P1h2MteRvCRBKjyY1WgPVC4E7agxjzos08kUwO85Nakg.JPEG/image-image-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 같은 티볼리 에어를 타는 지인이 얼마 전에 배터리를 바꿨다면 제일 먼저 얼마 들었는지 물어보게 되죠. 그런데 막상 내 차 견적을 받아보니 들었던 금액과 차이가 난다면요? 이럴 때는 지인에게 한 가지만 더 여쭤보세요. “그때 영수증에 배터리 이름이 뭐라고 적혀 있어요?” 차종은 같아도 견적에 적힌 배터리 종류나 규격이 다르면 금액에 차이가 날 수 있습니다. 제품까지 같다면 그다음엔 어디에서 어떤 작업을 받는 금액인지 비교하시면 됩니다. 인천 남동구 논현동에서 2023년식 더 뉴 티.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "인천배터리교체",
+        "남동구배터리",
+        "논현동배터리",
+        "논현동출장배터리",
+        "티볼리배터리",
+        "티볼리배터리교체",
+        "티볼리배터리가격",
+        "델코agm70",
+        "델코agm70가격",
+        "agm70가격",
+        "agm70교체",
+        "일등밧데리",
+        "자동차배터리",
+        "출장배터리",
+        "출장배터리교체"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "KG모빌리티",
+        "manufacturers": [
+          {
+            "id": "kgm",
+            "name": "KG모빌리티",
+            "inferredFromVehicle": true
+          }
+        ],
+        "vehicle": "티볼리",
+        "vehicles": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "티볼리",
+            "displayName": "티볼리",
+            "urlPath": "/car-battery/kgm/tivoli.html",
+            "matchedAlias": "티볼리",
+            "specificity": "detail"
+          }
+        ],
+        "detailModels": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "티볼리",
+            "displayVehicleName": "티볼리",
+            "label": "더 뉴 티볼리",
+            "slug": "the-new-tivoli",
+            "urlPath": "/car-battery/kgm/tivoli/the-new-tivoli.html",
+            "vehicleUrlPath": "/car-battery/kgm/tivoli.html",
+            "matchedAlias": "더 뉴 티볼리"
+          }
+        ],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kgm",
+            "manufacturerName": "KG모빌리티",
+            "vehicleName": "티볼리",
+            "displayName": "티볼리",
+            "urlPath": "/car-battery/kgm/tivoli.html",
+            "specificity": "detail"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "namdong-gu",
+          "regionName": "남동구",
+          "neighborhoodName": "논현동",
+          "label": "인천 남동구 논현동",
+          "urlPath": "/area/incheon/namdong-gu/nonhyeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "namdong-gu",
+            "regionName": "남동구",
+            "label": "인천 남동구",
+            "urlPath": "/area/incheon/namdong-gu.html",
+            "matchedAlias": "남동구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "namdong-gu",
+            "regionName": "남동구",
+            "name": "논현동",
+            "legalName": "인천광역시 남동구 논현동",
+            "label": "인천 남동구 논현동",
+            "urlPath": "/area/incheon/namdong-gu/nonhyeon-dong.html",
+            "matchedAlias": "논현동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kgm/tivoli.html"
+          ],
+          "details": [
+            "/car-battery/kgm/tivoli/the-new-tivoli.html"
+          ],
+          "manufacturers": [
+            "/car-battery/kgm.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/namdong-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/namdong-gu/nonhyeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "남동구 논현동에서 티볼리 더 뉴 티볼리 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 1,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224524685649",
       "title": "안양 동안구(관양동) 2024년식 뷰티풀코란도 델코 AGM70 출장배터리교체 가격 및 비용 안내｜코란도라고만 말씀드려도 될까요?",
