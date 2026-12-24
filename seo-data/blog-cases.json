@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-23T09:00:03.724Z",
+  "syncedAt": "2026-12-24T09:12:13.822Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 533,
+    "preservedPreviousPosts": 534,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 534,
+    "thumbnailSuccess": 535,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 485,
-    "vehicleMatches": 458,
+    "manufacturerMatches": 486,
+    "vehicleMatches": 459,
     "detailMatches": 119,
-    "regionMatches": 417,
-    "neighborhoodMatches": 348,
-    "batteryMatches": 416,
+    "regionMatches": 418,
+    "neighborhoodMatches": 349,
+    "batteryMatches": 417,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,173 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 417,
-    "actualRegionMatches": 417,
-    "actualNeighborhoodMatches": 348,
+    "actualAreaMatches": 418,
+    "actualRegionMatches": 418,
+    "actualNeighborhoodMatches": 349,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224528450589",
+      "title": "서울 동작구(상도동) 2019년식 제네시스 G70 델코 AGM80 출장배터리교체 가격 및 비용 안내｜새 배터리에 적힌 숫자, 기존 것과 달라도 될까요?",
+      "url": "https://blog.naver.com/kang10107/224528450589",
+      "publishedAt": "2026-12-24",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224528450589.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMjM0/MDAxNzk4MDI4NDcxMDMx.9yW4w1IE7AwocUkshtn8Vuzv0o9kZifEbuPvwQgfteAg.yGBSBYzYFhc4lNQrzOfN_DhCv9JmsAL4nkDEQlozARMg.JPEG/image-g70-agm80-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 배터리를 교체할 때 기존 제품과 새 제품을 나란히 볼 수 있는 순간이 있죠. 이때 새 배터리에 적힌 숫자가 더 작아 보이면 혹시 용량이 작은 걸로 바뀌는 건가 싶어 마음에 걸리실 수 있습니다. 그럴 땐 숫자 바로 옆에 붙은 글자까지 한번 봐주세요. 한쪽은 Ah라고 적힌 용량을 보고, 다른 쪽은 제품명에 들어간 숫자를 보고 계실 수도 있거든요. 두 제품에서 Ah 앞에 적힌 숫자가 서로 다르다면 표시된 용량에 차이가 있는 겁니다. 그때는 장착 전에 내 차에 맞는 제품으로 조회됐는지 확인해.......",
+      "tags": [
+        "서울배터리",
+        "서울자동차배터리",
+        "서울출장배터리",
+        "동작구배터리",
+        "동작구출장배터리",
+        "상도동출장배터리",
+        "제네시스배터리",
+        "제네시스g70배터리",
+        "g70배터리가격",
+        "g70배터리교체비용",
+        "g70배터리출장가격",
+        "제네시스출장배터리교체",
+        "델코agm80가격",
+        "델코agm80교체",
+        "델코agm80교체비용",
+        "델코agm80출장",
+        "agm80가격",
+        "agm80교체비용",
+        "agm80출장배터리",
+        "출장배터리",
+        "일등밧데리",
+        "자동차배터리",
+        "배터리교체비용"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "제네시스",
+        "manufacturers": [
+          {
+            "id": "genesis",
+            "name": "제네시스"
+          }
+        ],
+        "vehicle": "G70",
+        "vehicles": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G70",
+            "displayName": "G70",
+            "urlPath": "/car-battery/genesis/g70.html",
+            "matchedAlias": "G70",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "genesis",
+            "manufacturerName": "제네시스",
+            "vehicleName": "G70",
+            "displayName": "G70",
+            "urlPath": "/car-battery/genesis/g70.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "dongjak-gu",
+          "regionName": "동작구",
+          "neighborhoodName": "상도동",
+          "label": "서울 동작구 상도동",
+          "urlPath": "/area/seoul/dongjak-gu/sangdo-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "dongjak-gu",
+            "regionName": "동작구",
+            "label": "서울 동작구",
+            "urlPath": "/area/seoul/dongjak-gu.html",
+            "matchedAlias": "동작구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "dongjak-gu",
+            "regionName": "동작구",
+            "name": "상도동",
+            "legalName": "서울특별시 동작구 상도동",
+            "label": "서울 동작구 상도동",
+            "urlPath": "/area/seoul/dongjak-gu/sangdo-dong.html",
+            "matchedAlias": "상도동"
+          }
+        ],
+        "batteryModels": [
+          "AGM80"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/genesis/g70.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/genesis.html"
+          ],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/dongjak-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/seoul/dongjak-gu/sangdo-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm80.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "동작구 상도동에서 G70 AGM80 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224527544128",
       "title": "인천 남동구(논현동) 2023년식 더 뉴 티볼리 에어 델코 AGM70 출장배터리교체 가격 및 비용 안내｜같은 차인데 교체비가 왜 다를까요?",
