@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-25T09:23:32.781Z",
+  "syncedAt": "2026-12-28T10:12:28.783Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 535,
+    "preservedPreviousPosts": 536,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 536,
+    "thumbnailSuccess": 537,
     "thumbnailFallback": 0,
-    "manufacturerMatches": 487,
-    "vehicleMatches": 460,
+    "manufacturerMatches": 488,
+    "vehicleMatches": 461,
     "detailMatches": 119,
-    "regionMatches": 419,
-    "neighborhoodMatches": 350,
-    "batteryMatches": 418,
+    "regionMatches": 420,
+    "neighborhoodMatches": 351,
+    "batteryMatches": 419,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,171 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 419,
-    "actualRegionMatches": 419,
-    "actualNeighborhoodMatches": 350,
+    "actualAreaMatches": 420,
+    "actualRegionMatches": 420,
+    "actualNeighborhoodMatches": 351,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224533080307",
+      "title": "인천 계양구(작전동) 2021년식 기아 K8 델코 AGM70 출장배터리교체 가격 및 비용 안내｜일등밧데리",
+      "url": "https://blog.naver.com/kang10107/224533080307",
+      "publishedAt": "2026-12-28",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224533080307.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjdfMjEx/MDAxNzk4MzgyMzgxNzIz.tWj_M-O9Wn8uMaqEFapH-A64787N8VCJfBemdfUhE3Ag.JsauUvbuDuyONl7Fn7MDKmpluRLDzms_sGurx_q4ib8g.JPEG/image-k8-agm70-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 아침에 시동이 안 걸려서 한 번 고생하고 나면 배터리를 고르는 기준도 조금 달라집니다. 몇만 원 더 들더라도 다음에 똑같은 일을 겪지 않았으면 하는 마음이 드실 수 있죠. 그런데 비싼 배터리를 고르면 그만큼 방전될 일이 줄어들까요? 가격만 보고는 알 수 없습니다. 두 제품의 가격 차이가 내 차에 필요한 성능과 관련이 있는지, 평소에 배터리에서 꺼내 쓴 전기를 운전하면서 다시 채울 수 있는지에 따라 답이 달라집니다. 인천 계양구 작전동에서 2021년식 기아 K8에 델코 AGM70을 출장으.......",
+      "tags": [
+        "인천배터리",
+        "인천출장배터리",
+        "인천자동차배터리",
+        "계양구배터리",
+        "작전동배터리",
+        "작전동출장배터리",
+        "k8배터리",
+        "k8배터리가격",
+        "k8배터리교체",
+        "델코agm70",
+        "출장배터리교체",
+        "agm70",
+        "델코agm70가격",
+        "agm70가격",
+        "델코agm70교체비용",
+        "agm70교체비용",
+        "자동차배터리",
+        "자동차배터리가격",
+        "출장배터리가격",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": "기아",
+        "manufacturers": [
+          {
+            "id": "kia",
+            "name": "기아"
+          }
+        ],
+        "vehicle": "K8",
+        "vehicles": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "matchedAlias": "K8",
+            "specificity": "vehicle"
+          }
+        ],
+        "detailModels": [],
+        "vehicleHierarchy": [
+          {
+            "manufacturerId": "kia",
+            "manufacturerName": "기아",
+            "vehicleName": "K8",
+            "displayName": "K8",
+            "urlPath": "/car-battery/kia/k8.html",
+            "specificity": "vehicle"
+          }
+        ],
+        "actualWorkLocation": {
+          "level": "neighborhood",
+          "areaId": "incheon",
+          "areaName": "인천",
+          "regionId": "gyeyang-gu",
+          "regionName": "계양구",
+          "neighborhoodName": "작전동",
+          "label": "인천 계양구 작전동",
+          "urlPath": "/area/incheon/gyeyang-gu/jakjeon-dong.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "label": "인천",
+            "urlPath": "/area/incheon/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "gyeyang-gu",
+            "regionName": "계양구",
+            "label": "인천 계양구",
+            "urlPath": "/area/incheon/gyeyang-gu.html",
+            "matchedAlias": "계양구"
+          }
+        ],
+        "neighborhoods": [
+          {
+            "areaId": "incheon",
+            "areaName": "인천",
+            "regionId": "gyeyang-gu",
+            "regionName": "계양구",
+            "name": "작전동",
+            "legalName": "인천광역시 계양구 작전동",
+            "label": "인천 계양구 작전동",
+            "urlPath": "/area/incheon/gyeyang-gu/jakjeon-dong.html",
+            "matchedAlias": "작전동"
+          }
+        ],
+        "batteryModels": [
+          "AGM70"
+        ],
+        "symptoms": [
+          "방전",
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [
+            "/car-battery/kia/k8.html"
+          ],
+          "details": [],
+          "manufacturers": [
+            "/car-battery/kia.html"
+          ],
+          "areas": [
+            "/area/incheon/"
+          ],
+          "regions": [
+            "/area/incheon/gyeyang-gu.html"
+          ],
+          "neighborhoods": [
+            "/area/incheon/gyeyang-gu/jakjeon-dong.html"
+          ],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm70.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "계양구 작전동에서 K8 AGM70 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 1,
+        "vehicle": 1,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 1,
+        "battery": 1
+      }
+    },
     {
       "id": "224528458301",
       "title": "시흥(은행동) 2023년식 포드 머스탱 2.3L 델코 AGM70 출장배터리교체 가격 및 비용 안내｜용량을 키우면 오래 세워둬도 괜찮을까요?",
