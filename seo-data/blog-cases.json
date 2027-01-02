@@ -3,7 +3,7 @@
   "blogId": "kang10107",
   "sourceUrl": "https://blog.naver.com/kang10107",
   "rssUrl": "https://rss.blog.naver.com/kang10107.xml",
-  "syncedAt": "2026-12-28T10:12:28.783Z",
+  "syncedAt": "2027-01-02T09:30:02.308Z",
   "historicalBackfill": {
     "type": "naver-public-postlist",
     "archiveUrl": "https://blog.naver.com/PostList.naver?blogId=kang10107&categoryNo=0&currentPage=1",
@@ -480,16 +480,16 @@
   "stats": {
     "fetchedPosts": 50,
     "newPosts": 1,
-    "preservedPreviousPosts": 536,
+    "preservedPreviousPosts": 537,
     "duplicateRemoved": 49,
-    "thumbnailSuccess": 537,
+    "thumbnailSuccess": 538,
     "thumbnailFallback": 0,
     "manufacturerMatches": 488,
     "vehicleMatches": 461,
     "detailMatches": 119,
-    "regionMatches": 420,
+    "regionMatches": 421,
     "neighborhoodMatches": 351,
-    "batteryMatches": 419,
+    "batteryMatches": 420,
     "existingPosts": 50,
     "discoveredHistoricalPosts": 299,
     "historicalNewPosts": 249,
@@ -500,13 +500,122 @@
     "ambiguousPosts": 7,
     "oldestCachedDate": "2016-01-11",
     "newestCachedDate": "2026-08-26",
-    "actualAreaMatches": 420,
-    "actualRegionMatches": 420,
+    "actualAreaMatches": 421,
+    "actualRegionMatches": 421,
     "actualNeighborhoodMatches": 351,
     "mentionedServiceAreaPosts": 45,
     "serviceAreaOnlyMentionsExcluded": 41
   },
   "posts": [
+    {
+      "id": "224540169021",
+      "title": "관악구 행운동 캐딜락 CT6 델코 AGM95 출장 배터리 교체 가격｜지금 달린 제품 그대로 주문해도 될까요?",
+      "url": "https://blog.naver.com/kang10107/224540169021",
+      "publishedAt": "2027-01-02",
+      "publishedAtBasis": "naver-rss-kst",
+      "thumbnail": "/assets/blog-cases/224540169021.webp",
+      "sourceThumbnailUrl": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTQg/MDAxNzk4ODQ5OTk4ODQ5.G7XxSC1jSjc1uIEOS9xWvMmnWv1et43lkB5uV4uAECMg.tjJTZHcG4HniwnhUP0BHdSZoPOmBURkA_gnjRQ2RBtcg.JPEG/image-ct6-agm95-image-replacement-01-01.jpg?type=s3",
+      "sourceExcerpt": "서울 / 경기 / 인천 출장배터리 국산차 . 수입차 전 차종 진단기 무료코딩. 기본점검 무료 고객센터 1644-9141 안녕하세요. 일등밧데리입니다. 휴대폰에서 예전에 배터리를 주문한 내역을 찾았다면 이번에도 ‘다시 구매’를 누르면 될까요? 지금 달린 배터리가 내 차의 권장 규격에 맞는다면 같은 제품으로 다시 교체하셔도 됩니다. 예전 주문 내역으로 구매하실 때는 실제로 장착한 모델과 주문한 모델이 같은지도 살펴보세요. 그런데 이미 잘 쓰고 있는 배터리인데 왜 굳이 차에 맞는지 다시 확인할까요? 캐딜락 CT6 취급설명서에 그 이유를 이해하는 데 도움이 되는 대목이 있습니다. 먼저 서울 관악구 행운동의 2016년식 캐딜락 CT6 배.......",
+      "tags": [
+        "관악구배터리",
+        "행운동배터리",
+        "관악구출장배터리",
+        "관악구자동차배터리",
+        "캐딜락배터리",
+        "캐딜락배터리교체",
+        "델코agm95",
+        "agm95",
+        "델코agm95가격",
+        "델코agm95교체비용",
+        "agm95가격",
+        "출장배터리교체",
+        "자동차배터리교체",
+        "배터리교체",
+        "일등밧데리"
+      ],
+      "thumbnailStatus": "downloaded",
+      "thumbnailError": "",
+      "sources": [],
+      "facts": {
+        "manufacturer": null,
+        "manufacturers": [],
+        "vehicle": null,
+        "vehicles": [],
+        "detailModels": [],
+        "vehicleHierarchy": [],
+        "actualWorkLocation": {
+          "level": "region",
+          "areaId": "seoul",
+          "areaName": "서울",
+          "regionId": "gwanak-gu",
+          "regionName": "관악구",
+          "label": "서울 관악구",
+          "urlPath": "/area/seoul/gwanak-gu.html"
+        },
+        "mentionedServiceAreas": [],
+        "areas": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "label": "서울",
+            "urlPath": "/area/seoul/"
+          }
+        ],
+        "regions": [
+          {
+            "areaId": "seoul",
+            "areaName": "서울",
+            "regionId": "gwanak-gu",
+            "regionName": "관악구",
+            "label": "서울 관악구",
+            "urlPath": "/area/seoul/gwanak-gu.html",
+            "matchedAlias": "관악구"
+          }
+        ],
+        "neighborhoods": [],
+        "batteryModels": [
+          "AGM95"
+        ],
+        "symptoms": [
+          "교체",
+          "점검",
+          "코딩"
+        ],
+        "matchedPages": {
+          "vehicles": [],
+          "details": [],
+          "manufacturers": [],
+          "areas": [
+            "/area/seoul/"
+          ],
+          "regions": [
+            "/area/seoul/gwanak-gu.html"
+          ],
+          "neighborhoods": [],
+          "batteries": [
+            "/battery/agm/",
+            "/battery/agm/price.html",
+            "/battery/agm/capacity/agm95.html",
+            "/battery/",
+            "/battery/car-battery.html",
+            "/battery/replacement.html",
+            "/battery/price.html",
+            "/battery/mobile-replacement.html"
+          ]
+        }
+      },
+      "summary": "서울 관악구에서 AGM95 배터리 교체 실제 작업 사례입니다.",
+      "matchConfidence": {
+        "manufacturer": 0,
+        "vehicle": 0,
+        "detail": 0,
+        "actualLocation": 1,
+        "mentionedServiceArea": 0,
+        "region": 1,
+        "neighborhood": 0,
+        "battery": 1
+      }
+    },
     {
       "id": "224533080307",
       "title": "인천 계양구(작전동) 2021년식 기아 K8 델코 AGM70 출장배터리교체 가격 및 비용 안내｜일등밧데리",
