@@ -1,3 +1,5 @@
+import { batteryPrice } from "../js/smart-consult-prices.js";
+import { VISIT_HOURS, VOLTAGE_CHECK, PAYMENT_TERMS, IMPORT_MANUFACTURER_IDS, CODING_TITLE, CODING_DETAIL, CODING_ANSWER } from "./lib/service-facts.js";
 import fs from "node:fs";
 import { launcherMarkup } from "./lib/smart-consult-launcher.js";
 import { extractAgmCapacitiesFromText } from "./lib/battery-capacity.js";
@@ -17,7 +19,7 @@ const CSS_FILE = "css/battery-seo.css";
 const SITE_ORIGIN = "https://battery1.co.kr";
 const STANDARD_BATTERY_URL = "https://smartstore.naver.com/battery1/products/414050800";
 const AGM_BATTERY_URL = "https://smartstore.naver.com/battery1/products/575288571";
-const IMPORT_MANUFACTURER_IDS = new Set(["audi", "benz", "bmw", "ford", "jeep", "landrover", "mini", "volkswagen", "volvo"]);
+
 
 const TOPIC_LINKS = {
   hub: { label: "자동차배터리 정보 가이드", href: "/battery/" },
@@ -161,18 +163,18 @@ const FIXED_TOPICS = [
     summaryTitle: "교체비용 구성 요소",
     summaryItems: ["배터리 제품 가격", "차량별 작업 조건", "출장교체 서비스 지역", "수입차 코딩 가능성", "현장 결제 상담"],
     directQuestion: "자동차배터리 교체비용은 어떻게 결정되나요?",
-    directAnswer: "적용 배터리와 제품, 차량 구조, 수입차 코딩 여부, 출장교체 조건 등에 따라 달라질 수 있습니다. 정확한 비용은 차량 정보를 확인한 후 안내합니다.",
+    directAnswer: "차량에 맞는 배터리의 브랜드와 규격에 따라 교체 가격이 달라집니다. 아래 가격에는 출장비와 설치 공임이 포함됩니다.",
     sections: [
       ["제품 가격", "교체비용의 기본은 차량에 맞는 배터리 제품 가격입니다. 일반 DIN과 AGM 여부에 따라 선택지가 달라집니다."],
       ["차량 조건", "배터리 위치, 단자 구조, 차량 전력관리 방식에 따라 작업 확인 내용이 달라질 수 있습니다."],
       ["출장 조건", "공식 서비스지역에서 출장교체를 제공하며, 차량 위치와 현장 진입 조건을 확인해 방문 시간과 작업 준비사항을 안내합니다."],
-      ["수입차 코딩", "일부 수입차는 배터리 교체 후 등록 또는 코딩 확인이 필요할 수 있습니다. 차종별로 상담이 필요합니다."],
+      ["수입차 코딩", "차종별로 필요한 배터리 등록과 코딩은 현장에서 전문 진단기로 진행하며 코딩은 무료입니다."],
       ["비용 확인 방법", "임의 금액을 안내하기보다 차량 정보 확인 후 1644-9141 상담으로 정확한 교체 조건을 안내합니다."]
     ],
     related: ["price", "replacement", "mobile", "importCar", "agm", "discharge"],
     faqs: [
-      ["자동차배터리 교체비용에 출장비가 포함되나요?", "서비스 조건에 따라 안내가 달라질 수 있으므로 차량 위치와 차종을 알려주시면 상담에서 확인할 수 있습니다."],
-      ["수입차는 비용이 달라질 수 있나요?", "차종에 따라 AGM 배터리나 코딩 확인이 필요할 수 있어 일반 차량과 상담 내용이 달라질 수 있습니다."],
+      ["자동차배터리 교체비용에 출장비가 포함되나요?", "네. 표의 가격에는 출장비와 설치 공임이 포함됩니다. 기존 폐배터리를 보관하려면 상담 시 조건을 확인해 주세요."],
+      ["수입차는 비용이 달라질 수 있나요?", "차량에 맞는 배터리 규격에 따라 가격이 달라집니다. 필요한 코딩에는 별도 비용이 없습니다."],
       ["현장 결제도 가능한가요?", "현장 카드, 현금, 이체 결제 가능 여부는 상담 시 안내받을 수 있습니다."],
       ["정확한 비용은 어디로 문의하나요?", "1644-9141로 차량명, 연식, 현재 위치를 알려주시면 더 빠르게 안내받을 수 있습니다."]
     ]
@@ -221,15 +223,15 @@ const FIXED_TOPICS = [
     sections: [
       ["차량 위치 상담", "출장배터리는 차량이 있는 위치를 기준으로 상담합니다. 서울, 경기, 인천 지역 내에서도 일부 현장 조건은 확인이 필요합니다."],
       ["차종 확인", "제조사와 차량명, 연식, 세부모델을 확인하면 필요한 교체 배터리를 더 정확히 안내할 수 있습니다."],
-      ["방문 일정", "방문 시간은 당일 기사 배차와 교통 상황을 확인해 안내합니다."],
-      ["현장 교체", "전문 설치기사가 현장에서 배터리 교체와 기본 확인을 진행합니다."],
-      ["지역 SEO 연결", "서울, 인천, 경기 지역별 출장배터리 페이지에서 구/시와 동별 안내를 확인할 수 있습니다."]
+      ["방문 일정", VISIT_HOURS],
+      ["현장 교체", `${VOLTAGE_CHECK} ${PAYMENT_TERMS}`],
+      [CODING_TITLE, CODING_DETAIL]
     ],
     related: ["replacement", "replacementCost", "price", "discharge", "carBattery", "importCar"],
     faqs: [
       ["출장배터리 서비스 지역은 어디인가요?", "저희 일등밧데리는 서울·경기·인천의 공식 서비스지역에서 자동차배터리 출장교체 서비스를 제공합니다. 상세 지역은 지역별 출장배터리 페이지와 서비스 지역 안내에서 확인하실 수 있습니다."],
       ["차량 위치만 알려주면 되나요?", "차량 위치와 함께 제조사, 차량명, 연식, 연료 정보를 알려주시면 더 정확한 안내가 가능합니다."],
-      ["현장에서 결제할 수 있나요?", "현장 카드, 현금, 이체 결제 가능 여부는 상담 시 최종 안내됩니다."],
+      ["현장에서 결제할 수 있나요?", "네. 현장에서 카드, 현금, 계좌이체로 결제하실 수 있습니다."],
       ["출장배터리교체 비용은 어떻게 확인하나요?", "적용 배터리와 위치, 작업 조건에 따라 달라질 수 있어 1644-9141 상담으로 확인해 주세요."]
     ]
   },
@@ -277,14 +279,14 @@ const FIXED_TOPICS = [
     sections: [
       ["제조사별 차이", "BMW, 벤츠, 아우디 등 수입차는 제조사와 세부모델에 따라 적용 배터리와 확인 절차가 달라질 수 있습니다."],
       ["AGM 적용 차량", "수입차는 AGM 배터리가 적용되는 경우가 많지만 모든 수입차가 AGM은 아닙니다. 실제 차량 조건을 확인해야 합니다."],
-      ["코딩 가능성", "일부 차종은 배터리 교체 후 등록 또는 코딩 확인이 필요할 수 있습니다. 차종에 따라 상담 내용이 달라집니다."],
+      [CODING_TITLE, CODING_DETAIL],
       ["차량 DB 연결", "일등밧데리 차량 DB에 등록된 수입차 제조사 허브에서 차량별 배터리 가격 및 교체 페이지를 확인할 수 있습니다."],
-      ["출장 상담", "저희 일등밧데리는 공식 서비스지역에서 수입차 배터리 출장교체를 제공합니다. 차량 정보와 현장 조건을 확인한 뒤 1644-9141 전화상담으로 방문 시간을 안내합니다."]
+      ["출장 상담", `저희 일등밧데리는 공식 서비스지역에서 수입차 배터리 출장교체를 제공합니다. ${VISIT_HOURS} 문의: 1644-9141`]
     ],
     related: ["agm", "agmPrice", "replacementCost", "mobile", "price", "carBattery"],
     faqs: [
       ["수입차 배터리는 모두 AGM인가요?", "아닙니다. AGM 적용 차량이 많지만 차종과 연식에 따라 다르므로 차량별 적용 배터리 확인이 필요합니다."],
-      ["수입차는 코딩이 꼭 필요한가요?", "모든 수입차가 반드시 코딩이 필요한 것은 아니며 차종에 따라 필요할 수 있습니다."],
+      ["수입차는 코딩이 꼭 필요한가요?", CODING_ANSWER],
       ["수입차 출장배터리 상담도 가능한가요?", "차량 위치와 차종, 적용 배터리를 확인한 뒤 상담을 안내합니다."],
       ["수입차 배터리 가격은 어디서 확인하나요?", "차량별 적용 배터리를 먼저 확인하고 AGM 또는 일반 DIN 상품의 현재 판매가격을 확인해 주세요."]
     ],
@@ -627,6 +629,37 @@ function renderDirectAnswer(topic) {
       </section>`;
 }
 
+function renderInstalledPrices() {
+  const catalog = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "battery-prices.json"), "utf8"));
+  const rows = [];
+  for (const [brand, definition] of Object.entries(catalog.brands)) {
+    const codes = Object.keys(definition.prices ?? catalog.prices);
+    for (const code of codes) {
+      const quote = batteryPrice(code, catalog, brand);
+      if (!quote.supported || !quote.amount || quote.code !== code || catalog.unpriced.includes(code)) continue;
+      rows.push(`              <tr><td>${escapeHtml(definition.label)}</td><th scope="row">${escapeHtml(code)}</th><td style="text-align:right;white-space:nowrap">${quote.amount.toLocaleString("ko-KR")}원</td></tr>`);
+    }
+  }
+  if (!rows.length) throw new Error("No approved replacement prices");
+  return `
+      <section class="section" id="installed-prices" style="scroll-margin-top:90px">
+        <div class="section-heading">
+          <h2>출장·설치 공임 포함 배터리 교체 가격</h2>
+          <p>스마트스토어 상품가와 구분되는 현장 교체 가격입니다. 기존 폐배터리 수거 조건이며, 필요한 차량의 코딩은 무료입니다.</p>
+        </div>
+        <div class="table-card">
+          <table class="battery-table" style="min-width:0">
+            <caption style="padding:12px">브랜드·규격별 출장 교체 가격 (원)</caption>
+            <thead><tr><th scope="col">브랜드</th><th scope="col">규격</th><th scope="col" style="text-align:right">교체 가격</th></tr></thead>
+            <tbody>
+${rows.join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">차량명과 연식, 세부모델에 따라 적용 규격이 다릅니다. <a href="tel:16449141">1644-9141</a>로 차량과 방문 위치를 알려주시면 정확한 규격과 비용을 안내합니다.</p>
+      </section>`;
+}
+
 function renderSections(topic) {
   const cards = topic.sections.map(([heading, body]) => `
           <article class="info-card">
@@ -964,7 +997,7 @@ function renderTopicPage(topic, { manufacturers, capacityGroups, blogCases }) {
   const content = `${renderBreadcrumb(breadcrumbs)}
 ${renderHero(topic)}
 ${renderDirectAnswer(topic)}
-${renderSections(topic)}
+${topic.id === "replacementCost" ? renderInstalledPrices() + "\n" : ""}${renderSections(topic)}
 ${extra}
 ${renderTopicLinks(topic)}
 ${renderBridgeLinks({ includeArea: topic.id !== "mobile" })}

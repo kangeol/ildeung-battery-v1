@@ -1,3 +1,4 @@
+import { IMPORT_MANUFACTURER_IDS, CODING_TITLE } from "./lib/service-facts.js";
 import fs from "node:fs";
 import { writeGeneratedFile } from "./lib/generated-file-writer.js";
 import { launcherMarkup } from "./lib/smart-consult-launcher.js";
@@ -25,17 +26,6 @@ const STANDARD_BATTERY_URL = "https://smartstore.naver.com/battery1/products/414
 const AGM_BATTERY_URL = "https://smartstore.naver.com/battery1/products/575288571";
 const TODAY = new Date().toISOString().slice(0, 10);
 const VEHICLE_IMAGE_ROOT = "/assets/seo/vehicle";
-const IMPORT_MANUFACTURER_IDS = new Set([
-  "audi",
-  "benz",
-  "bmw",
-  "ford",
-  "jeep",
-  "landrover",
-  "mini",
-  "volkswagen",
-  "volvo"
-]);
 
 const VEHICLE_SLUG_OVERRIDES = {
   "그랜저": "grandeur",
@@ -1245,7 +1235,7 @@ function renderVehiclePage({ manufacturer, vehicle, rows, detailGroups, blogCase
               <li>기본 / 업그레이드 배터리 안내</li>
               <li>AGM 적용 여부 확인</li>
               <li>현재 배터리 판매가격 확인</li>
-              <li>서울·경기·인천 자동차배터리 출장교체 서비스</li>
+              <li>서울·경기·인천 자동차배터리 출장교체 서비스</li>${IMPORT_MANUFACTURER_IDS.has(manufacturer.id) ? `\n              <li>${CODING_TITLE} · 필요 시 전문 진단기로 현장 진행</li>` : ""}
             </ul>
             <p class="vehicle-help-copy">차량 세부모델을 모르시면 <a href="${prefix}search.html">차량 배터리 찾기</a>에서 확인해 주세요.</p>
             <div class="button-row">
@@ -1332,7 +1322,7 @@ function renderDetailPage({ manufacturer, vehicle, group, detailGroups, blogCase
               <li>기본 / 업그레이드 배터리 안내</li>
               <li>AGM 적용 여부 확인</li>
               <li>현재 배터리 판매가격 확인</li>
-              <li>서울·경기·인천 자동차배터리 출장교체 서비스</li>
+              <li>서울·경기·인천 자동차배터리 출장교체 서비스</li>${IMPORT_MANUFACTURER_IDS.has(manufacturer.id) ? `\n              <li>${CODING_TITLE} · 필요 시 전문 진단기로 현장 진행</li>` : ""}
             </ul>
             <p class="vehicle-help-copy">차량 세부모델을 모르시면 <a href="${prefix}search.html">차량 배터리 찾기</a>에서 확인해 주세요.</p>
             <div class="button-row">
@@ -1412,7 +1402,7 @@ function renderManufacturerHub({ manufacturer, vehiclePages, allRows, blogCases 
       <section class="hero-card">
         <p class="eyebrow">Manufacturer</p>
         <h1>${escapeHtml(manufacturer.name)} 자동차 배터리 가격 및 교체 안내</h1>
-        <p class="hero-desc">${escapeHtml(manufacturer.name)} 차량은 연식과 세부모델에 따라 장착되는 배터리가 달라질 수 있습니다. 차량별 배터리 가격 및 교체 안내 페이지와 차량 배터리 찾기 기능을 함께 확인해 주세요.</p>
+        <p class="hero-desc">${escapeHtml(manufacturer.name)} 차량은 연식과 세부모델에 따라 장착되는 배터리가 달라질 수 있습니다. 차량별 배터리 가격 및 교체 안내 페이지와 차량 배터리 찾기 기능을 함께 확인해 주세요.</p>${IMPORT_MANUFACTURER_IDS.has(manufacturer.id) ? `\n        <p class="hero-desc"><strong>${CODING_TITLE}</strong> · 차량별로 필요한 절차를 전문 진단기로 현장에서 직접 진행합니다.</p>` : ""}
         <p class="notice">현재 DB 기준 ${vehicleCount.toLocaleString("ko-KR")}개 차량명, ${allRows.length.toLocaleString("ko-KR")}개 세부모델 데이터가 등록되어 있습니다.</p>
         <div class="button-row">
           <a class="btn primary" href="${prefix}search.html">차량 배터리 찾기</a>

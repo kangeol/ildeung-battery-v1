@@ -1,3 +1,4 @@
+import { SAME_DAY, VOLTAGE_CHECK, PAYMENT_TERMS, CODING_ANSWER } from "./lib/service-facts.js";
 import fs from "node:fs";
 import { writeGeneratedFile } from "./lib/generated-file-writer.js";
 import { launcherMarkup } from "./lib/smart-consult-launcher.js";
@@ -298,7 +299,7 @@ function renderHero({ eyebrow, h1, serviceLabel, description, imageAlt, imagePat
             </div>
           </div>
         </div>
-        <p class="area-hero-desc">저희 일등밧데리는 ${escapeHtml(serviceLabel)}에서 자동차배터리 출장교체 서비스를 제공합니다. ${escapeHtml(description)} ${VISIT_COPY} ${SCHEDULE_COPY}</p>
+        <p class="area-hero-desc">저희 일등밧데리는 ${escapeHtml(serviceLabel)}에서 자동차배터리 출장교체 서비스를 제공합니다. ${escapeHtml(description)} ${VISIT_COPY} ${SAME_DAY}. 상담 시 ${SCHEDULE_COPY}</p>
         ${noteHtml}
       </section>`;
 }
@@ -360,7 +361,7 @@ function renderServiceInfo(locationLabel, parentLabel) {
           </article>
           <article class="info-card">
             <h3>수입차 배터리 상담</h3>
-            <p>수입차는 배터리 교체 후 코딩이나 진단기 확인이 필요한 경우가 있어, 차종과 연식을 함께 알려주시면 더 정확히 안내할 수 있습니다.</p>
+            <p>수입차는 차종에 따라 전문 진단기로 현장에서 배터리를 등록하고 필요한 코딩을 무료로 진행합니다.</p>
           </article>
         </div>
       </section>`;
@@ -376,7 +377,7 @@ function renderReplacementProcess() {
         <ol class="process-list">
           <li><strong>차량 정보 확인</strong><span>제조사, 차량명, 연식, 연료, 세부모델을 확인합니다.</span></li>
           <li><strong>교체 배터리 확인</strong><span>차량에 맞는 일반 DIN 또는 AGM 적용 여부와 배터리 교체 조건을 안내합니다.</span></li>
-          <li><strong>방문 교체</strong><span>전문 설치기사가 차량 위치로 방문해 배터리 교체와 기본 점검을 진행합니다.</span></li>
+          <li><strong>방문 교체</strong><span>${VOLTAGE_CHECK} ${PAYMENT_TERMS}</span></li>
         </ol>
         <div class="process-link-row">
           <a class="text-link" href="/battery-replacement.html">출장배터리 교체 과정 자세히 보기 →</a>
@@ -416,7 +417,7 @@ function renderFaq(locationLabel, type, localFaq) {
       [`${locationLabel} 출장배터리 교체가 가능한가요?`, `네. 저희 일등밧데리는 ${locationLabel}의 안내된 서비스 지역에서 자동차배터리 출장교체 서비스를 제공합니다. ${SCHEDULE_COPY}`],
       [`${locationLabel} 자동차배터리 가격은 얼마인가요?`, "자동차배터리 가격은 규격과 AGM 여부에 따라 달라집니다. 고정 가격을 임의로 안내하지 않고, 현재 판매가격과 출장교체 상담을 구분해 안내합니다."],
       ["AGM 배터리도 출장교체 가능한가요?", "AGM 배터리 적용 차량은 차종별 적용 배터리 확인이 필요합니다. 차량 정보를 알려주시면 교체 가능 여부와 상담 방향을 안내합니다."],
-      ["수입차 배터리 코딩도 가능한가요?", "수입차는 차종에 따라 진단기 확인이나 코딩이 필요할 수 있습니다. 정확한 가능 여부는 차량 정보를 기준으로 상담합니다."],
+      ["수입차 배터리 코딩도 가능한가요?", CODING_ANSWER],
       ["내 차에 맞는 배터리를 모르면 어떻게 하나요?", "내 차 배터리 직접 찾기에서 차량 조건을 선택하거나 1644-9141로 문의하시면 확인을 도와드립니다."]
     ];
 
@@ -693,7 +694,7 @@ function renderRegionPage(area, region, blogCases) {
           "차량 위치 방문 배터리 교체",
           "방전·시동불량 증상 안내",
           "일반 DIN·AGM 배터리 구분",
-          "수입차 배터리 및 코딩 상담",
+          "수입차 배터리 등록 및 필요 시 무료 코딩",
           "현장 카드·현금·이체 가능"
         ],
         note: region.note || ""
